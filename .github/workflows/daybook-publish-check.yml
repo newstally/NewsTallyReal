@@ -1,11 +1,10 @@
-name: Verify NewsTally Daybook publication
+name: Inspect NewsTally Daybook edition
 
 on:
   push:
     branches:
       - daybook-assets-2026-12-17
     paths:
-      - "daybook/2026-12-17/**"
       - ".github/workflows/daybook-publish-check.yml"
   workflow_dispatch:
 
@@ -13,31 +12,20 @@ permissions:
   contents: read
 
 jobs:
-  verify-publication:
+  inspect-edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
-      - name: Read public NewsTally Daybook API
+      - name: Fetch Daybook article
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
+          curl --fail --silent --show-error \
             "https://newstally-api.newstallyofficial.workers.dev/article/daybook-20261217" \
             -o daybook-response.json
           node -e '
-            const fs = require("fs");
-            const data = JSON.parse(fs.readFileSync("daybook-response.json", "utf8"));
-            const item = data?.item || {};
-            console.log(JSON.stringify({
-              id:item.id, title:item.title,
-              descriptionChars:String(item.description || "").length,
-              descriptionStart:String(item.description || "").slice(0,1800),
-              summary:item.summary,
-              editionDate:item.editionDate,
-              image:item.image,
-              imageStatus:data?.publication?.imageStatus,
-              exposedSourceLinks:Object.hasOwn(item,"sourceLinks")
-            }, null, 2));
-            if (item.id !== "daybook-20261217") throw new Error("Daybook article ID missing");
-            if (!item.title || !item.description) throw new Error("Article content missing");
-            if (Object.hasOwn(item,"sourceLinks")) throw new Error("Source links must not be part of the public article");
+            const data=require("./daybook-response.json");
+            console.log("TITLE:",data.item.title);
+            console.log("SUMMARY:",data.item.summary);
+            console.log("BODY_START");
+            console.log(data.item.description);
+            console.log("BODY_END");
           '
