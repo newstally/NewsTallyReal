@@ -1,10 +1,11 @@
-name: Inspect NewsTally Daybook edition
+name: Verify NewsTally Daybook edition
 
 on:
   push:
     branches:
       - daybook-assets-2026-12-17
     paths:
+      - "daybook/2026-12-17/article-payload.en.json"
       - ".github/workflows/daybook-publish-check.yml"
   workflow_dispatch:
 
@@ -12,20 +13,35 @@ permissions:
   contents: read
 
 jobs:
-  inspect-edition:
+  verify-edition:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Fetch Daybook article
+      - name: Verify English edition API
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error \
-            "https://newstally-api.newstallyofficial.workers.dev/article/daybook-20261217" \
-            -o daybook-response.json
+          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
+            "https://api.newstally.in/daybook/editions" -o editions.json
+          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
+            "https://api.newstally.in/article/daybook20261217" -o article.json
           node -e '
-            const data=require("./daybook-response.json");
-            console.log("TITLE:",data.item.title);
-            console.log("SUMMARY:",data.item.summary);
-            console.log("BODY_START");
-            console.log(data.item.description);
-            console.log("BODY_END");
+            const fs=require("fs");
+            const editions=JSON.parse(fs.readFileSync("editions.json","utf8"));
+            const data=JSON.parse(fs.readFileSync("article.json","utf8"));
+            const item=data.item||{};
+            console.log(JSON.stringify({
+              editionCount:editions.editions?.length,
+              title:item.title,
+              storyCount:item.stories?.length,
+              descriptionChars:String(item.description||"").length,
+              publication:data.publication,
+              exposesResearchReferences:Object.hasOwn(item,"sourceLinks")
+            },null,2));
+            if(item.id!=="daybook-20261217") throw new Error("Wrong article ID");
+            if(!String(item.title||"").includes("14 Important Stories")) throw new Error("English title not served");
+            if(!Array.isArray(item.stories)||item.stories.length!==14) throw new Error("Expected 14 article stories");
+            if(Object.hasOwn(item,"sourceLinks")) throw new Error("Research references must not be exposed");
           '
+          curl --fail --silent --show-error --retry 3 \
+            "https://api.newstally.in/daybook/assets?date=2026-12-17" -o assets.json
+          node -e 'const a=require("./assets.json"); console.log("Image generation:",a.status,a.completed,"/",a.total);'
