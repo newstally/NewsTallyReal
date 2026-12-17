@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
-      - name: Verify English edition and wait for editorial illustrations
+      - name: Verify English Daybook editorial summary and images
         run: |
           set -euo pipefail
           base="https://newstally-api.newstallyofficial.workers.dev"
@@ -33,31 +33,32 @@ jobs:
               editionCount:editions.editions?.length,
               title:item.title,
               storyCount:item.stories?.length,
+              keyPoints:item.keyPoints?.length,
+              bottomLineChars:String(item.bottomLine||"").length,
+              imageCaption:item.imageCaption,
+              descriptionChars:String(item.description||"").length,
               publication:data.publication,
-              articleImage:item.image,
               exposesResearchReferences:Object.hasOwn(item,"sourceLinks")
             },null,2));
             if(item.id!=="daybook-20261217") throw new Error("Wrong article ID");
-            if(item.title!=="NewsTally Daybook: 14 Important Stories | 17 December 2026") throw new Error("English title not served");
+            if(item.title!=="The Day in Focus: 14 Stories That Matter") throw new Error("Editorial headline not served");
             if(!Array.isArray(item.stories)||item.stories.length!==14) throw new Error("Expected 14 article stories");
+            if(!Array.isArray(item.keyPoints)||item.keyPoints.length!==4) throw new Error("Expected four key takeaways");
+            if(!item.bottomLine||!item.description.includes("The big picture")) throw new Error("Complete conclusion missing");
+            if(item.imageCaption!=="AI-generated for reference") throw new Error("AI image caption mismatch");
             if(Object.hasOwn(item,"sourceLinks")) throw new Error("Research references must not be exposed");
-            if(!editions.editions?.some(e=>e.articleId==="daybook-20261217")) throw new Error("Daybook date missing from archive");
+            if(!editions.editions?.some(e=>e.articleId==="daybook-20261217" && e.title==="The Day in Focus: 14 Stories That Matter")) throw new Error("Daybook date/headline missing from archive");
           '
-          last=""
-          for attempt in $(seq 1 36); do
-            curl --fail --silent --show-error "$base/daybook/assets?date=2026-12-17" -o assets.json
-            state=$(node -e 'const a=require("./assets.json"); console.log(a.status+":"+a.completed+":"+a.total)')
-            error=$(node -e 'const a=require("./assets.json"); console.log(a.error || "")')
-            echo "Illustration pipeline attempt $attempt: $state \${error:+error=$error}"
-            last="$state"
-            case "$state" in complete:14:14) break ;; esac
-            sleep 10
-          done
-          test "$last" = "complete:14:14"
+          curl --fail --silent --show-error "$base/daybook/assets?date=2026-12-17" -o assets.json
+          node -e '
+            const a=require("./assets.json");
+            console.log("Final image state:",a.status,a.completed,"/",a.total);
+            if(a.completed!==14 || a.total!==14) throw new Error("Not all story images are available");
+          '
           curl --fail --silent --show-error "$base/article/daybook-20261217" -o final-article.json
           node -e '
-            const a=require("./assets.json"), item=require("./final-article.json").item;
+            const item=require("./final-article.json").item;
             const missing=(item.stories||[]).filter(s=>!s.image);
-            console.log("Final images:",a.completed,"/",a.total,"missing story images:",missing.length);
-            if(a.completed!==14||missing.length) throw new Error("Some story images are not ready");
+            console.log("Story images with URL:",14-missing.length,"/",item.stories?.length);
+            if(missing.length) throw new Error("Some story images are missing");
           '
