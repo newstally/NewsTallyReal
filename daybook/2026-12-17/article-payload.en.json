@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-17",
-  "title": "NewsTally Daybook: 14 Important Stories | 17 December 2026",
-  "summary": "India–EU trade pact signed; Chinakuri mine disaster; MV LILAC sinks in the Gulf of Aden; UNDOF incident in Syria; RBI liquidity shortfall; Gaganyaan parachute test; winter fog in Madhya Pradesh; Orchha's UNESCO bid; NGT plantation directions; NMC's foreign medical qualifications portal; Oscars shortlist; India–Belgium Strategic Partnership; the death of a tribal rights activist under investigation; and the Women's U-19 Asia Cup semi-final.",
-  "dek": "The day's biggest developments, clearly explained — with the context, impact and what happens next.",
+  "title": "The Day in Focus: 14 Stories That Matter",
+  "summary": "A landmark India–EU trade deal, a deadly mine disaster, urgent maritime and security developments, and major updates in the economy, science, public policy, culture and sport.",
+  "dek": "A clear, complete briefing on what happened, why it matters and what comes next.",
   "publishedAt": "2026-12-17T17:00:00+05:30",
   "stories": [
     {
@@ -174,5 +174,24 @@
       "imagePrompt": "High-quality editorial women's youth cricket photograph of two young female cricket players in blue and green kits standing on a cricket field before a match, stadium and wickets in soft focus, no visible team logos or text, respectful professional sports photography, wide landscape."
     }
   ],
-  "coverImage": "https://res.cloudinary.com/nkwwgrwi/image/upload/v1797518178/newstally/daybook/2026/daybook-20261217-cover.webp"
+  "coverImage": "https://res.cloudinary.com/nkwwgrwi/image/upload/v1797518178/newstally/daybook/2026/daybook-20261217-cover.webp",
+  "keyPoints": [
+    {
+      "label": "Trade & diplomacy",
+      "text": "India signed a landmark free-trade agreement with the European Union and upgraded ties with Belgium. The pact still needs the required approval and legal steps before it can take effect."
+    },
+    {
+      "label": "Public safety & security",
+      "text": "The reported Chinakuri mine disaster toll reached 33 as rescue and identification work continued. The MV LILAC sinking and an incident involving UN peacekeepers in Syria also raised urgent questions, with details still being investigated."
+    },
+    {
+      "label": "Economy, science & public policy",
+      "text": "Banking liquidity came under pressure amid advance-tax payments, while ISRO advanced Gaganyaan parachute testing. New developments also affected foreign medical qualification recognition and the care of highway plantations."
+    },
+    {
+      "label": "States, culture & sport",
+      "text": "Madhya Pradesh faced severe cold and fog; Orchha moved ahead in its UNESCO nomination process. India-linked short films made the Oscars shortlist, and the Women's U-19 Asia Cup semi-final was scheduled for 18 December."
+    }
+  ],
+  "bottomLine": "The day was defined by a major economic and diplomatic breakthrough, alongside serious public-safety and regional-security concerns. Progress in space, education, environmental oversight and heritage added a wider picture of change."
 }
