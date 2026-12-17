@@ -47,7 +47,8 @@ jobs:
           for attempt in $(seq 1 24); do
             curl --fail --silent --show-error "$base/daybook/assets?date=2026-12-17" -o assets.json
             state=$(node -e 'const a=require("./assets.json"); console.log(a.status+":"+a.completed+":"+a.total)')
-            echo "Illustration pipeline attempt $attempt: $state"
+            error=$(node -e 'const a=require("./assets.json"); console.log(a.error || "")')
+            echo "Illustration pipeline attempt $attempt: $state \${error:+error=$error}"
             last="$state"
             case "$state" in complete:14:14) break ;; esac
             sleep 10
