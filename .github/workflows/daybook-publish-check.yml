@@ -1,0 +1,43 @@
+name: Verify NewsTally Daybook publication
+
+on:
+  push:
+    branches:
+      - daybook-assets-2026-12-17
+    paths:
+      - "daybook/2026-12-17/**"
+      - ".github/workflows/daybook-publish-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch public NewsTally article API
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
+            "https://newstally-api.newstallyofficial.workers.dev/article/daybook-20261217" \
+            -o daybook-response.json
+          node -e '
+            const fs = require("fs");
+            const data = JSON.parse(fs.readFileSync("daybook-response.json", "utf8"));
+            if (data?.item?.id !== "daybook-20261217") throw new Error("Daybook article ID missing");
+            if (!String(data?.item?.title || "").includes("17 दिसंबर 2026")) throw new Error("Unexpected article title");
+            if (data?.publication?.status !== "published") throw new Error("Publication status is not published");
+            if (data?.publication?.imageStatus !== "cloudinary") throw new Error("Cloudinary image is not confirmed: " + JSON.stringify(data?.publication));
+            if (!String(data?.item?.image || "").startsWith("https://res.cloudinary.com/nkwwgrwi/")) throw new Error("Cloudinary secure URL missing");
+            console.log(JSON.stringify({id:data.item.id,title:data.item.title,image:data.item.image,publication:data.publication}, null, 2));
+          '
+      - name: Confirm article web route
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 2 \
+            "https://newstally.in/news/daybook-20261217" \
+            -o article-page.html
+          grep -qi "NewsTally" article-page.html
+          echo "NewsTally article route returned HTTP 200"
