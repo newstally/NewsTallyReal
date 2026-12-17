@@ -16,15 +16,14 @@ permissions:
 jobs:
   verify-edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
-      - name: Verify English edition and archive
+      - name: Verify English edition and wait for editorial illustrations
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
-            "https://newstally-api.newstallyofficial.workers.dev/daybook/editions" -o editions.json
-          curl --fail --silent --show-error --retry 3 --retry-delay 5 \
-            "https://newstally-api.newstallyofficial.workers.dev/article/daybook-20261217" -o article.json
+          base="https://newstally-api.newstallyofficial.workers.dev"
+          curl --fail --silent --show-error --retry 3 --retry-delay 5 "$base/daybook/editions" -o editions.json
+          curl --fail --silent --show-error --retry 3 --retry-delay 5 "$base/article/daybook-20261217" -o article.json
           node -e '
             const fs=require("fs");
             const editions=JSON.parse(fs.readFileSync("editions.json","utf8"));
@@ -34,7 +33,6 @@ jobs:
               editionCount:editions.editions?.length,
               title:item.title,
               storyCount:item.stories?.length,
-              descriptionChars:String(item.description||"").length,
               publication:data.publication,
               articleImage:item.image,
               exposesResearchReferences:Object.hasOwn(item,"sourceLinks")
@@ -45,6 +43,20 @@ jobs:
             if(Object.hasOwn(item,"sourceLinks")) throw new Error("Research references must not be exposed");
             if(!editions.editions?.some(e=>e.articleId==="daybook-20261217")) throw new Error("Daybook date missing from archive");
           '
-          curl --fail --silent --show-error --retry 3 \
-            "https://newstally-api.newstallyofficial.workers.dev/daybook/assets?date=2026-12-17" -o assets.json
-          node -e 'const a=require("./assets.json"); console.log("Image pipeline:",a.status,a.completed,"/",a.total);'
+          last=""
+          for attempt in $(seq 1 24); do
+            curl --fail --silent --show-error "$base/daybook/assets?date=2026-12-17" -o assets.json
+            state=$(node -e 'const a=require("./assets.json"); console.log(a.status+":"+a.completed+":"+a.total)')
+            echo "Illustration pipeline attempt $attempt: $state"
+            last="$state"
+            case "$state" in complete:14:14) break ;; esac
+            sleep 10
+          done
+          test "$last" = "complete:14:14"
+          curl --fail --silent --show-error "$base/article/daybook-20261217" -o final-article.json
+          node -e '
+            const a=require("./assets.json"), item=require("./final-article.json").item;
+            const missing=(item.stories||[]).filter(s=>!s.image);
+            console.log("Final images:",a.completed,"/",a.total,"missing story images:",missing.length);
+            if(a.completed!==14||missing.length) throw new Error("Some story images are not ready");
+          '
