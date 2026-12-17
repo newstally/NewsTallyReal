@@ -22,9 +22,9 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --retry 3 --retry-delay 5 \
-            "https://api.newstally.in/daybook/editions" -o editions.json
+            "https://newstally-api.newstallyofficial.workers.dev/daybook/editions" -o editions.json
           curl --fail --silent --show-error --retry 3 --retry-delay 5 \
-            "https://api.newstally.in/article/daybook20261217" -o article.json
+            "https://newstally-api.newstallyofficial.workers.dev/article/daybook20261217" -o article.json
           node -e '
             const fs=require("fs");
             const editions=JSON.parse(fs.readFileSync("editions.json","utf8"));
@@ -46,5 +46,5 @@ jobs:
             if(!editions.editions?.some(e=>e.articleId==="daybook-20261217")) throw new Error("Daybook date missing from archive");
           '
           curl --fail --silent --show-error --retry 3 \
-            "https://api.newstally.in/daybook/assets?date=2026-12-17" -o assets.json
+            "https://newstally-api.newstallyofficial.workers.dev/daybook/assets?date=2026-12-17" -o assets.json
           node -e 'const a=require("./assets.json"); console.log("Image pipeline:",a.status,a.completed,"/",a.total);'
