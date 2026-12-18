@@ -1,8 +1,15 @@
 {
   "editionDates": [
+    "2026-12-18",
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-18",
+      "articleId": "daybook-20261218",
+      "title": "The Day in Focus: 12 Stories That Matter",
+      "summary": "India’s trade ambitions, legal and public-safety developments, women’s enterprise and a regional jobs push lead today’s news."
+    },
     {
       "date": "2026-12-17",
       "articleId": "daybook-20261217",
