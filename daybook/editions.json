@@ -1,9 +1,16 @@
 {
   "editionDates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "articleId": "daybook-20261219",
+      "title": "The Day in Focus: 14 Stories That Matter",
+      "summary": "India’s inflation fight, parliamentary debate over rights and voter rolls, winter weather and a changing global security landscape shape Saturday’s news."
+    },
     {
       "date": "2026-12-18",
       "articleId": "daybook-20261218",
