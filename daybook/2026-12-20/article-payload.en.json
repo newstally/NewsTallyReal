@@ -1,0 +1,171 @@
+{
+  "editionDate": "2026-12-20",
+  "title": "The Day in Focus: 13 Stories That Matter",
+  "summary": "Parliament’s winter agenda, India’s sporting success, northern weather alerts and global security tensions lead Sunday’s news, with important developments from Madhya Pradesh.",
+  "dek": "A carefully checked briefing on decisions, public risks and developments shaping India and the wider world.",
+  "publishedAt": "2026-12-20T19:59:32+05:30",
+  "stories": [
+    {
+      "id": "parliament-winter-session",
+      "title": "All-Party Meeting Sets Stage for Parliament’s Short Winter Session",
+      "eventDate": "2026-12-20",
+      "summary": "Government and opposition met ahead of the seven-sitting session beginning December 21.",
+      "body": [
+        "The government convened an all-party meeting ahead of Parliament’s Winter Session, scheduled for December 21–30. The agenda lists GST amendments, banking governance reforms, an anti-doping amendment and Delhi special-provisions legislation.",
+        "Opposition parties want debate on electoral-roll revision, tribal rights, prices and the West Bengal coal-mine tragedy, and have criticised the short sitting. The meeting did not guarantee time for each issue; House negotiations will determine the agenda."
+      ],
+      "imagePrompt": "Editorial illustration of Parliament House with government and opposition benches preparing a legislative agenda, GST papers and democratic debate"
+    },
+    {
+      "id": "gst-amendment-bills",
+      "title": "Three GST Amendment Bills Listed as Winter Session Opens",
+      "eventDate": "2026-12-20",
+      "summary": "The government plans amendments to Central, Integrated and Union Territory GST laws to implement GST Council recommendations.",
+      "body": [
+        "The three GST amendment bills are listed for parliamentary business, following recommendations from the GST Council’s 57th meeting on October 8. Finance Minister Nirmala Sitharaman is scheduled to introduce them in the Lok Sabha on December 21.",
+        "Their practical effect depends on the bill text passed and subsequent implementation. Businesses and tax professionals should treat these as proposals until Parliament completes the process."
+      ],
+      "imagePrompt": "Editorial illustration of GST tax documents, Parliament silhouette, calculator and small business storefronts"
+    },
+    {
+      "id": "mp-tet-exam",
+      "title": "Madhya Pradesh Holds Teacher Eligibility Test Across 52 Districts",
+      "eventDate": "2026-12-20",
+      "summary": "The examination was scheduled at 93 centres for 33,834 teachers, including 737 candidates at two Bhopal centres.",
+      "body": [
+        "Madhya Pradesh held its Teacher Eligibility Test on Sunday across all 52 districts. Local reports put attendance arrangements at 93 centres for 33,834 candidates; Bhopal had two centres for 737 candidates. The reported exam window was 11 a.m. to 1:30 p.m.",
+        "The test is part of teacher qualification processes, not a confirmation of appointment. Results and further recruitment steps depend on the examination authority’s official notices."
+      ],
+      "imagePrompt": "Editorial illustration of teacher eligibility examination hall in Madhya Pradesh with candidates writing at spaced desks"
+    },
+    {
+      "id": "ujjain-asi-excavation",
+      "title": "ASI Begins Excavation at Ujjain Site; Possible Stupa Remains Unconfirmed",
+      "eventDate": "2026-12-20",
+      "summary": "Reports say archaeologists returned to a site after 87 years to investigate possible buried remains of a major Buddhist structure.",
+      "body": [
+        "Local reporting said an Archaeological Survey of India team began excavation at a Ujjain site after an 87-year interval. The possibility of a substantial stupa has been raised, but work is at an early stage.",
+        "Archaeological identification requires stratigraphy, artefacts, dating and documented findings. Until ASI releases evidence, the proposed monument remains a research question, not a confirmed discovery; the excavation may nonetheless illuminate the region’s cultural history."
+      ],
+      "imagePrompt": "Editorial illustration of archaeologists carefully excavating an ancient mound near Ujjain, measured trenches and possible stone foundations"
+    },
+    {
+      "id": "mp-dgp-selection",
+      "title": "UPSC Response Reopens Madhya Pradesh DGP Succession Question",
+      "eventDate": "2026-12-20",
+      "summary": "A report says the UPSC asked the state to return to its original three-name shortlist rather than a revised nine-officer panel.",
+      "body": [
+        "A Sunday report said the UPSC rejected Madhya Pradesh’s revised nine-officer panel and asked the state to choose from an original shortlist finalized November 20. The reported names are Varun Kapoor, Upendra Jain and Pragya Richa Srivastava.",
+        "The account is based on press reporting of a December 15 communication, not a reproduced official order in this edition. The state’s response and formal appointment process remain pending; no successor should be assumed."
+      ],
+      "imagePrompt": "Editorial illustration of Madhya Pradesh police headquarters and a senior officer appointment shortlist on an administrative desk"
+    },
+    {
+      "id": "ujjain-air-quality",
+      "title": "Ujjain Air-Quality Preparedness Draws Scrutiny Ahead of Simhastha",
+      "eventDate": "2026-12-20",
+      "summary": "A state Assembly response reported by media said no dedicated pollution action plan was proposed despite several poor-air days in December.",
+      "body": [
+        "Local reports revisited a December 10 Assembly answer saying Ujjain recorded poor air quality on seven of the first 18 days of December and that no specific pollution action plan for Simhastha 2028 or smog-tower proposal was under consideration.",
+        "With a large pilgrimage expected, monitoring, dust control, traffic planning and public-health advice matter alongside any technology. This is a dated government position reported Sunday, not a new policy announcement."
+      ],
+      "imagePrompt": "Editorial illustration of Ujjain temple skyline under winter haze with air-quality monitor and pilgrimage planning"
+    },
+    {
+      "id": "india-women-odi",
+      "title": "India Women Seal ODI Series in Cape Town With 130-Run Win",
+      "eventDate": "2026-12-19",
+      "summary": "India scored 366 for five and dismissed South Africa for 236 to take an unassailable 2–0 series lead.",
+      "body": [
+        "India won the second women’s ODI in Cape Town on Saturday by 130 runs, according to the BCCI match centre. India made 366/5; South Africa were all out for 236 in 46 overs, giving India an unassailable series lead.",
+        "Shafali Verma scored 75, Smriti Mandhana 66, Harmanpreet Kaur 98 and Richa Ghosh 79 not out. Sayali Satghare took four wickets for 43. The final match offers both sides another chance to test combinations."
+      ],
+      "imagePrompt": "Editorial illustration of Indian women's cricket team celebrating an ODI win at Cape Town, scoreboard 366 versus 236"
+    },
+    {
+      "id": "imd-winter-weather",
+      "title": "IMD Forecasts Himalayan Rain and Snow, Warns of Northern Weather Disruption",
+      "eventDate": "2026-12-20",
+      "summary": "The December 20 bulletin forecasts precipitation in Himalayan areas and spells of cold and fog-related disruption in northern regions.",
+      "body": [
+        "The India Meteorological Department’s 8:35 a.m. bulletin forecast rain or snow across parts of Jammu and Kashmir, Ladakh and Himachal Pradesh, with further precipitation windows through the week. Rain was also forecast in Uttarakhand and parts of the northern plains on specified dates.",
+        "Conditions differ by district and day. Fog can affect road, rail and air travel, while snow can disrupt mountain routes; travellers should consult current local alerts and transport advisories."
+      ],
+      "imagePrompt": "Editorial illustration of Himalayan snow clouds and dense winter fog along a northern Indian highway"
+    },
+    {
+      "id": "tel-aviv-protest",
+      "title": "Large Anti-Government Rally in Tel Aviv Turns Into Police Clashes",
+      "eventDate": "2026-12-19",
+      "summary": "Thousands protested in Tel Aviv on Saturday, blocking a highway and confronting police, according to reports published Sunday.",
+      "body": [
+        "International reporting described thousands gathering in Tel Aviv on December 19, blocking a major highway and clashing with police. Accounts said stones and fireworks were used and police deployed water cannon; injury and arrest totals varied across updates.",
+        "The demonstration is described as among the largest since Prime Minister Gadi Eisenkot took office. Details may evolve as authorities update figures; the government’s response and whether protests continue will shape the political outlook."
+      ],
+      "imagePrompt": "Editorial illustration of civic demonstration on a Tel Aviv highway with police water cannon in distance, balanced non-graphic style"
+    },
+    {
+      "id": "black-sea-shipping",
+      "title": "Romania Blames Russia for Drone Attacks on Black Sea Commercial Ships",
+      "eventDate": "2026-12-20",
+      "summary": "Romania’s president attributed drone attacks on three commercial vessels to Russia, raising maritime security concerns.",
+      "body": [
+        "A Sunday AP report said Romanian President Nicușor Dan attributed drone attacks on three commercial ships in the Black Sea to Russia. The incident adds to conflict-related risks affecting shipping routes and infrastructure in the region.",
+        "Attribution is the president’s stated position; investigation and responses remain important. Commercial shipping faces safety, insurance and route pressures in a conflict-adjacent sea, and the episode may prompt diplomatic or maritime-security action."
+      ],
+      "imagePrompt": "Editorial illustration of cargo ships in the Black Sea with coastal radar and distant drone threat silhouettes"
+    },
+    {
+      "id": "jordan-executions",
+      "title": "Jordan Executes Nine Convicted Prisoners, Including Church-Attack Convicts",
+      "eventDate": "2026-12-20",
+      "summary": "AP reported nine executions, including three people convicted in an attack on a Greek Orthodox church funeral that killed ten.",
+      "body": [
+        "Associated Press’ Sunday regional roundup reported that Jordan executed nine people convicted of crimes including terrorism. Three were convicted in connection with an attack on a Greek Orthodox church funeral that killed ten; another had been convicted of killing a security officer.",
+        "The roundup does not detail each legal history or appeal. The development comes amid wider regional tensions and renewed questions around security, punishment and protection of religious communities."
+      ],
+      "imagePrompt": "Editorial illustration of Jordanian courthouse steps and justice ministry building, restrained security symbolism"
+    },
+    {
+      "id": "gaza-winter",
+      "title": "Gaza’s Winter Conditions Keep Displaced Families at Acute Risk",
+      "eventDate": "2026-12-20",
+      "summary": "Regional reporting describes deaths and medical emergencies among displaced people amid cold, inadequate shelter and continuing conflict.",
+      "body": [
+        "AP’s Sunday regional roundup cited Gaza health officials reporting deaths from Israeli strikes in the preceding day and described a visiting Catholic leader’s assessment of the humanitarian situation as catastrophic. Other reporting has highlighted children and displaced families exposed to severe cold in inadequate shelters.",
+        "Casualty and exposure figures can change and may be difficult to independently verify in real time. Safe shelter, winter supplies, medical access and civilian protection remain urgent priorities; evolving tallies are not independently confirmed here."
+      ],
+      "imagePrompt": "Respectful editorial illustration of displaced Gaza families in temporary shelters facing winter rain and cold, aid tents and blankets"
+    },
+    {
+      "id": "sudan-civilian-attack",
+      "title": "Reported Drone Strike on Sudan Soccer Field Raises Civilian-Safety Alarm",
+      "eventDate": "2026-12-20",
+      "summary": "AP reported an alleged drone attack on a South Darfur soccer field with deaths including children; details remain subject to verification.",
+      "body": [
+        "A Sunday Associated Press roundup said an alleged drone attack struck a soccer field in South Darfur, killing 13 people including four children, according to the report. The incident was included in wider coverage of conflict and instability.",
+        "Attribution, circumstances and casualty details can be difficult to independently establish and may be revised. The report underscores danger to civilian spaces; further credible monitoring and humanitarian reporting is needed to clarify events."
+      ],
+      "imagePrompt": "Editorial illustration of an empty football pitch in South Darfur with damaged perimeter and distant conflict smoke, no bodies"
+    }
+  ],
+  "keyPoints": [
+    {
+      "label": "Parliament & Policy",
+      "text": "The Winter Session begins Monday with GST and governance bills; opposition demands for debate on electoral rolls, tribal rights and public concerns remain unresolved."
+    },
+    {
+      "label": "Madhya Pradesh & Public Services",
+      "text": "Teacher testing, a new archaeological excavation and questions over police leadership and Ujjain air-quality preparedness put education, heritage and institutional planning in focus."
+    },
+    {
+      "label": "Weather & Safety",
+      "text": "IMD forecasts Himalayan precipitation and northern winter disruption; fog, cold and local travel conditions call for district-level advisories."
+    },
+    {
+      "label": "Sport & Global Affairs",
+      "text": "India’s women secured the ODI series in South Africa, while protests in Israel, Black Sea shipping risks and crises in Sudan and Gaza underline international instability."
+    }
+  ],
+  "bottomLine": "Sunday’s news combines the start of a consequential parliamentary week with public-service and sporting developments. The larger test is delivery: laws need scrutiny, institutions need accountability, weather warnings need preparation, and global crises demand credible protection for civilians."
+}
