@@ -1,0 +1,193 @@
+{
+  "editionDate": "2026-12-21",
+  "title": "The Day in Focus: 14 Stories That Matter",
+  "summary": "Parliament’s turbulent opening, India’s trade push and semiconductor ambitions, the Bengal mine tragedy, winter hazards and renewed Middle East tensions shape Monday’s news.",
+  "dek": "A day of policy debate and industrial ambition at home, as rescue operations continue in West Bengal and conflict risks mount across the Gulf.",
+  "publishedAt": "2026-12-21T19:19:04+05:30",
+  "stories": [
+    {
+      "id": "parliament-winter-session-opens",
+      "title": "Winter Session Opens Amid Opposition Protests and Early Adjournments",
+      "eventDate": "2026-12-21",
+      "summary": "India’s Winter Session began with disruptions over multiple political and public concerns.",
+      "body": [
+        "Parliament’s Winter Session opened on December 21 and is scheduled to continue through December 30. Both Houses faced opposition sloganeering and adjournments on the first day, with tribal protests in Chhattisgarh among the issues raised, according to parliamentary reporting.",
+        "Prime Minister Narendra Modi urged members to hold meaningful debate, while ministers said disruptions could limit opportunities to discuss legislation and public concerns. The session’s listed business includes banking governance, GST-related changes and other bills; scrutiny and floor time will determine how much advances before the session ends."
+      ],
+      "imagePrompt": "Editorial illustration of India's Parliament complex in winter, Lok Sabha and Rajya Sabha chambers with lawmakers debating, realistic architectural details, restrained newspaper graphic style."
+    },
+    {
+      "id": "bengal-chinakuri-mine-rescue",
+      "title": "Chinakuri Mine Rescue Continues as Floodwater and Toxic Gas Slow Search",
+      "eventDate": "2026-12-21",
+      "summary": "Recovery efforts at a West Bengal coal mine remain difficult more than a week after the December 13 explosion.",
+      "body": [
+        "Rescue operations at Chinakuri No. 3 Colliery in Paschim Bardhaman entered another day after the December 13 blast. Reports on December 21 said 36 bodies had been brought to the surface from 42 located underground, while additional workers were feared trapped; figures describing missing workers vary across reports and remain subject to official confirmation.",
+        "Waterlogging, damaged passages and concerns about toxic gases have slowed teams using specialised rescue equipment. Authorities are working on pumping and ventilation measures, while the tragedy has intensified scrutiny of mine safety and alleged lapses. Investigation and identification of victims continue."
+      ],
+      "imagePrompt": "Somber editorial illustration of rescue teams in helmets beside a flooded underground coal mine entrance in West Bengal, pump hoses, emergency lights and safety equipment, no identifiable victims."
+    },
+    {
+      "id": "india-trade-pacts-parliament",
+      "title": "Government Highlights Trade Agreements as Parliament Debates India’s Global Market Access",
+      "eventDate": "2026-12-21",
+      "summary": "Ministers presented recent trade agreements as a major shift in India’s international economic engagement.",
+      "body": [
+        "Commerce and Industry Minister Piyush Goyal and External Affairs Minister S. Jaishankar addressed Parliament on December 21 about recent trade agreements involving the European Union, Canada and the United States. The government said the deals could widen access for Indian exporters and strengthen economic ties amid supply-chain uncertainty.",
+        "The agreements are at different procedural stages, so negotiated terms should not be confused with fully implemented market access. Businesses will need to meet standards and compete effectively, while sensitive domestic sectors and the final ratification process remain important to the agreements’ impact."
+      ],
+      "imagePrompt": "Editorial illustration of Indian export containers, a globe and trade-route lines linking India with Europe, Canada and the United States, contemporary economic newspaper style."
+    },
+    {
+      "id": "gujarat-semiconductor-policy-2",
+      "title": "Gujarat Launches Semiconductor Policy 2.0 to Build a Wider Chip Ecosystem",
+      "eventDate": "2026-12-21",
+      "summary": "The state unveiled a new policy targeting chip design, fabrication, packaging, research and skills.",
+      "body": [
+        "Gujarat Chief Minister Bhupendra Patel launched Viksit Gujarat Semiconductor Policy 2.0 on December 21 at GIFT City. The policy aligns with the national India Semiconductor Mission 2.0 and aims to attract investment across design, equipment and materials, manufacturing, research and workforce training.",
+        "The state says projects worth more than US$14 billion were approved under its earlier 2022–27 policy, with production under way at four of six approved projects. The new framework seeks to build on that base, including planned fabrication activity in Dholera and packaging capacity around Sanand; delivery will depend on project execution, talent and supply chains."
+      ],
+      "imagePrompt": "Detailed editorial illustration of a semiconductor wafer and chip fabrication cleanroom in Gujarat, engineers in protective suits, Dholera industrial skyline in the background, blue and silver palette."
+    },
+    {
+      "id": "gwalior-telecom-manufacturing-zone",
+      "title": "Gwalior Set to Host India’s First Telecom Manufacturing Zone",
+      "eventDate": "2026-12-21",
+      "summary": "Union minister Jyotiraditya Scindia announced a telecom manufacturing zone in Madhya Pradesh, with a groundbreaking planned for December 24.",
+      "body": [
+        "The proposed zone in Gwalior is intended to attract telecom equipment manufacturing and investment, according to an announcement reported by Akashvani on December 21. A groundbreaking ceremony is scheduled for December 24, making the project a significant industrial-development prospect for Madhya Pradesh.",
+        "The announcement signals an effort to deepen domestic telecom supply chains and create skilled jobs beyond established industrial centres. Investment commitments, construction timelines and the number of jobs will need to be confirmed as the project moves from announcement to implementation."
+      ],
+      "imagePrompt": "Editorial illustration of a planned telecom manufacturing industrial zone near Gwalior, modern factory buildings, telecom antennas and workers, central India landscape."
+    },
+    {
+      "id": "mp-winter-fog-weather",
+      "title": "Cold and Fog Persist Across Madhya Pradesh; Travel Caution Urged",
+      "eventDate": "2026-12-21",
+      "summary": "Low temperatures and morning fog affected several districts, including Bhopal, Gwalior and Rewa.",
+      "body": [
+        "Local reports citing weather observations said Shahdol recorded a minimum near 4.7°C and Bhopal around 5.2°C, while fog reduced visibility in parts of northern Madhya Pradesh on December 21. Conditions varied by district and time of day.",
+        "Forecasts indicated a modest short-term rise in night temperatures before colder conditions could return. Commuters should follow local weather and transport advisories, especially during early-morning travel; these reported readings are station observations, not a uniform statewide temperature."
+      ],
+      "imagePrompt": "Editorial illustration of winter fog over Bhopal streets and a Madhya Pradesh highway, headlights diffused through mist, thermometer showing chilly conditions, realistic weather-news artwork."
+    },
+    {
+      "id": "imd-north-india-fog-alert",
+      "title": "IMD Warns of Cold-Day Conditions and Dense Fog in Northern India",
+      "eventDate": "2026-12-21",
+      "summary": "The weather department forecast cold conditions and fog across parts of the Himalayan region, Uttar Pradesh and Bihar.",
+      "body": [
+        "India’s Meteorological Department forecast cold-day conditions in Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttar Pradesh and Bihar on December 21. Dense to very dense fog was expected in parts of eastern Uttar Pradesh, with fog also possible in other northern areas.",
+        "Fog can disrupt road, rail and air movement and increase collision risk, while prolonged cold is particularly challenging for older people, infants and those without adequate shelter. Travellers should check updated local advisories because visibility and conditions can change quickly."
+      ],
+      "imagePrompt": "Editorial illustration of a fogbound North Indian railway platform and road with winter-clad commuters, distant Himalayan foothills, muted cold-weather tones."
+    },
+    {
+      "id": "crop-residue-power-use",
+      "title": "Centre Says Crop Residue Is Being Used as Fuel in Power and Industrial Units",
+      "eventDate": "2026-12-21",
+      "summary": "The environment minister told Parliament that crop residue from northern states is being used in several energy and industrial applications.",
+      "body": [
+        "Environment Minister Bhupender Yadav told Parliament that around 40 per cent of crop residue generated in Punjab, Haryana and Himachal Pradesh was being used as fuel in thermal power plants, brick kilns and gas-based power plants, according to Akashvani’s report of his response.",
+        "Using agricultural residue can create a market for material otherwise burned in fields, but the figure covers multiple uses and does not by itself establish how much seasonal pollution has been avoided. Collection logistics, fuel quality and enforcement against open burning remain central to air-quality policy."
+      ],
+      "imagePrompt": "Editorial illustration of harvested crop stubble being baled and transported to a power plant biomass co-firing facility in northern India, farmers and clean-energy machinery."
+    },
+    {
+      "id": "higher-education-enrolment-data",
+      "title": "Government Reports Growth in Muslim Student Enrolment in Higher Education",
+      "eventDate": "2026-12-21",
+      "summary": "The education ministry cited a rise in enrolment between the 2019–20 and 2023–24 academic years.",
+      "body": [
+        "Minister of State for Education Sukanta Majumdar told Parliament that enrolment of Muslim students in higher education rose by about 7.23 per cent between 2019–20 and 2023–24. The reported count increased from roughly 21 lakh students to a higher total over the period.",
+        "The figure is an aggregate enrolment trend and should not be read as proof that access or completion gaps have disappeared. Its significance depends on population share, regional distribution, institution type, affordability and retention—areas where further detailed data and policy support matter."
+      ],
+      "imagePrompt": "Editorial illustration of diverse Indian university students entering a campus library and lecture hall, education data chart subtly in background, inclusive documentary style."
+    },
+    {
+      "id": "coast-guard-aparajit-commissioned",
+      "title": "Coast Guard Commissions Fast Patrol Vessel Aparajit",
+      "eventDate": "2026-12-21",
+      "summary": "The Indian Coast Guard commissioned a new patrol vessel at Goa Shipyard, completing an eight-ship Adamya-class series.",
+      "body": [
+        "The Indian Coast Guard commissioned ICGS Aparajit at Goa Shipyard Limited on December 21, Akashvani reported. The commissioning completes the eight-vessel Adamya-class shipbuilding series and adds a locally built patrol craft to the service.",
+        "Fast patrol vessels support maritime surveillance, search and rescue, law enforcement and coastal security. The commissioning is also a marker of domestic shipbuilding capacity, though operational value depends on crew readiness, maintenance and deployment alongside the wider fleet."
+      ],
+      "imagePrompt": "Editorial illustration of Indian Coast Guard fast patrol vessel Aparajit being commissioned at Goa Shipyard, Indian maritime flags, shipyard cranes and calm coastal water."
+    },
+    {
+      "id": "india-hpv-diagnostic-aid-somalia",
+      "title": "India Hands Over 12,000 HPV Testing Kits to Somalia",
+      "eventDate": "2026-12-21",
+      "summary": "India’s ambassador delivered diagnostic and testing kits to Somalia’s health authorities as part of medical assistance.",
+      "body": [
+        "Indian Ambassador Adarsh Swaika handed over 12,000 HPV diagnostic and testing kits to Somalia’s Director General of Health and Human Services in Mogadishu on December 21, according to Akashvani. The transfer continues India’s recent medical assistance to the country.",
+        "HPV testing can help identify risk of cervical cancer and support early intervention when linked to follow-up care. The practical impact will depend on distribution to clinics, trained personnel, laboratory capacity and access to treatment for patients with positive results."
+      ],
+      "imagePrompt": "Editorial illustration of public-health officials in Mogadishu receiving boxed HPV diagnostic kits, clinic laboratory setting, India-Somalia health cooperation, respectful documentary tone."
+    },
+    {
+      "id": "maldives-chagos-diplomatic-claim",
+      "title": "Maldives Renews Claim to Chagos Islands and Seeks Talks with Britain",
+      "eventDate": "2026-12-21",
+      "summary": "The Maldives submitted historical documents to the United Kingdom and called for discussions over the strategically important archipelago.",
+      "body": [
+        "The Maldives renewed its claim to the Chagos Archipelago on December 21, submitting historical documents to Britain and inviting Prime Minister Andy Burnham to begin formal talks, according to a report carried by Akashvani.",
+        "The islands’ future is tied to sovereignty, the rights and interests of displaced Chagossians, and the strategic role of the Diego Garcia military facility. The renewed claim adds a diplomatic dimension to an already sensitive regional issue; any resolution would require negotiations and consideration of existing international arrangements."
+      ],
+      "imagePrompt": "Editorial illustration of the Chagos Archipelago in the Indian Ocean with a diplomatic document, Maldives and UK flags on a conference table, map-focused geopolitical news graphic."
+    },
+    {
+      "id": "gaza-strikes-ceasefire-pressure",
+      "title": "Fresh Gaza Strikes and Aid Diplomacy Put Ceasefire Under Strain",
+      "eventDate": "2026-12-21",
+      "summary": "Reports of Israeli strikes and casualties continued as foreign diplomats pressed for humanitarian access and progress on a peace plan.",
+      "body": [
+        "International reporting on December 21 described Israeli strikes in Gaza that killed civilians, including a woman and child, while Israeli officials said they were targeting Hamas militants. Casualty details and claims about specific targets differ among sources and remain contested in the conflict environment.",
+        "French Foreign Minister Jean-Noël Barrot visited the Kerem Shalom crossing and called for it to remain open, with aid supplies including tents delivered. The renewed violence underscores the fragility of ceasefire arrangements and the urgent need for civilian protection, reliable humanitarian access and independent verification of incidents."
+      ],
+      "imagePrompt": "Respectful editorial illustration of Gaza's damaged urban skyline, humanitarian aid trucks and tents near a border crossing, diplomats and relief workers, no graphic injury."
+    },
+    {
+      "id": "hormuz-saudi-maritime-risk",
+      "title": "Attacks Around Saudi Ports and Strait of Hormuz Raise Shipping Risks",
+      "eventDate": "2026-12-21",
+      "summary": "Reported strikes and vessel incidents across the Gulf unsettled markets and heightened concern over energy and maritime security.",
+      "body": [
+        "Reuters reported on December 21 that a projectile attack at Jazan port killed a worker and injured others, while separate incidents involving a bulk carrier and tanker in the Strait of Hormuz raised alarm. Reports also described attacks on Saudi infrastructure, with responsibility and details developing across the incidents.",
+        "The Strait of Hormuz is a critical route for global energy shipments, so disruptions can affect insurance costs, freight rates and oil-market sentiment even before supply is interrupted. Regional authorities and shipping operators face pressure to clarify incidents, protect crews and prevent further escalation."
+      ],
+      "imagePrompt": "Editorial illustration of commercial tanker ships passing through the Strait of Hormuz under heightened security, distant Gulf port infrastructure and alert coast guard vessels, tense but nonviolent."
+    },
+    {
+      "id": "sports-ilt20-aiff-football",
+      "title": "Cricket and Football Headlines: ILT20 Champions and Indian Football Leadership Shift",
+      "eventDate": "2026-12-21",
+      "summary": "The Abu Dhabi Knight Riders won their first ILT20 title, while Praful Patel returned as AIFF president amid other weekend sports results.",
+      "body": [
+        "A December 21 sports roundup reported that Abu Dhabi Knight Riders secured their maiden International League T20 championship. The result adds a new title-holder to the franchise tournament and caps a major cricket weekend in the Gulf.",
+        "The same roundup reported Praful Patel’s return as All India Football Federation president, succeeding Kalyan Chaubey, alongside major international football results. The federation leadership change will be watched for its implications for governance, domestic competitions and the development pathway for Indian football."
+      ],
+      "imagePrompt": "Editorial illustration split composition of Abu Dhabi Knight Riders lifting a T20 cricket trophy under stadium lights and Indian football officials at a federation podium, sports-news style."
+    }
+  ],
+  "keyPoints": [
+    {
+      "label": "Governance & Economy",
+      "text": "Parliament’s disrupted opening puts legislative scrutiny and debate time under pressure, while the government presents trade agreements as a route to broader export opportunities."
+    },
+    {
+      "label": "Industry & Jobs",
+      "text": "Gujarat’s semiconductor policy and the proposed Gwalior telecom zone signal ambitions to expand high-value manufacturing, but delivery depends on investment, infrastructure and skills."
+    },
+    {
+      "label": "Safety & Weather",
+      "text": "The Chinakuri mine disaster remains a grave rescue and accountability challenge; fog and cold across northern India and Madhya Pradesh also call for practical public-safety precautions."
+    },
+    {
+      "label": "Global Risk & Public Health",
+      "text": "Gaza and Gulf shipping incidents underline fragile regional security, while India’s HPV diagnostic assistance shows how international cooperation can support preventive healthcare."
+    }
+  ],
+  "bottomLine": "India’s day combined a push for economic integration and advanced manufacturing with difficult tests of democratic debate, worker safety and winter preparedness. Abroad, humanitarian strain and maritime insecurity remain risks that could quickly spill into wider economic and diplomatic consequences."
+}
