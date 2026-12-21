@@ -1,11 +1,18 @@
 {
   "editionDates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-21",
+      "articleId": "daybook-20261221",
+      "title": "The Day in Focus: 14 Stories That Matter",
+      "summary": "Parliament’s turbulent opening, India’s trade push and semiconductor ambitions, the Bengal mine tragedy, winter hazards and renewed Middle East tensions shape Monday’s news."
+    },
     {
       "date": "2026-12-20",
       "articleId": "daybook-20261220",
