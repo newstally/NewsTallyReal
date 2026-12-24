@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -9,6 +10,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-24",
+      "articleId": "daybook-20261224",
+      "title": "The Day in Focus: 15 Stories That Matter",
+      "summary": "India’s banking reform proposal and market jitters share the spotlight with a Pakistan bombing, a fragile Ukraine holiday truce, Middle East tensions, winter weather and a new global chess tour."
+    },
     {
       "date": "2026-12-23",
       "articleId": "daybook-20261223",
