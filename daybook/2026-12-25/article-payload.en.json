@@ -1,0 +1,204 @@
+{
+  "editionDate": "2026-12-25",
+  "title": "Christmas Day: 14 Stories Shaping India and the World",
+  "summary": "Christmas brings a day of reflection and disruption: India’s banking cyber alerts and proposed public-bank reforms, a cricket series win, fresh US scrutiny of offshore jobs, severe winter weather and humanitarian crises from Ukraine to Africa.",
+  "dek": "A Christmas edition tracking India’s financial safeguards, policy debates and sport alongside weather risks, conflict, humanitarian emergencies and a few signs of recovery.",
+  "publishedAt": "2026-12-25T19:39:22+05:30",
+  "stories": [
+    {
+      "id": "indian-banks-cyber-alerts",
+      "title": "Cyber incidents put Indian banks on alert as Bank of India pauses digital transfers",
+      "eventDate": "2026-12-25",
+      "summary": "Bank of India temporarily suspended some digital transfer functions after detecting an attempted cyberattack, amid disclosures of incidents at several lenders.",
+      "body": [
+        "Bank of India said it had temporarily halted digital fund transfers and the addition of new beneficiaries after detecting an attempted cyberattack. Reports on Friday said multiple Indian lenders had disclosed cyber incidents in recent days, with service interruptions and security reviews at some banks.",
+        "The immediate priority is to protect customer accounts and restore services safely. Authorities and banks have not publicly established a single coordinated attack or confirmed a common cause; customers should rely on their bank’s official updates, avoid suspicious links and never share OTPs or credentials. Further disclosures and service restoration updates are expected."
+      ],
+      "imagePrompt": "Editorial illustration of an Indian bank digital banking dashboard temporarily paused behind a cybersecurity shield, customers using phones, subtle warning icons, professional newsroom graphic, no readable logos or text."
+    },
+    {
+      "id": "banking-governance-bill",
+      "title": "Banking governance Bill heads to parliamentary committee with 49% foreign investment proposal",
+      "eventDate": "2026-12-25",
+      "summary": "A Bill introduced on Thursday proposes lifting the foreign investment ceiling in public sector banks from 20% to 49% while retaining government ownership and control.",
+      "body": [
+        "Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026, in the Lok Sabha on December 24. It was referred to the Parliamentary Standing Committee on Finance for detailed examination after Opposition concerns. The proposal would raise the foreign investment cap in public sector banks from 20% to 49%, while government ownership and control would remain.",
+        "The Bill also proposes changes to board composition, director expertise, tenure and governance rules, including greater representation of women and skills in technology, risk and green finance. The referral means scrutiny and debate continue; the proposal is not yet law. Its balance between access to capital, public ownership and independent oversight will be central to the committee’s work."
+      ],
+      "imagePrompt": "Editorial illustration of Indian Parliament committee reviewing a banking reform document, public-sector bank building and global capital symbols in background, balanced governance theme, no legible text."
+    },
+    {
+      "id": "india-sri-lanka-t20-series",
+      "title": "India clinches T20I series after 30-run win over Sri Lanka in Cuttack",
+      "eventDate": "2026-12-24",
+      "summary": "India beat Sri Lanka by 30 runs in the second T20I to take an unassailable 2–0 lead in the three-match series.",
+      "body": [
+        "India scored 191 for eight in Cuttack on December 24, with Ishan Kishan making 82 from 54 balls. Sri Lanka, chasing 192, finished on 161 for seven as India secured a 30-run victory and the series with one match remaining.",
+        "The match was also reported as India’s 2,000th men’s international, a milestone in the team’s long cricket history. India and Sri Lanka are scheduled to play the final T20I in Pune on December 28; the result offers India momentum while the visitors look to finish the series strongly."
+      ],
+      "imagePrompt": "Dynamic editorial cricket illustration of an Indian batter playing a powerful T20 shot under stadium lights in Cuttack, Sri Lankan fielders in action, celebratory but realistic sports-news art, no team logos."
+    },
+    {
+      "id": "us-offshoring-review-india-gcc",
+      "title": "US review of companies shifting white-collar jobs overseas raises questions for India’s GCC sector",
+      "eventDate": "2026-12-25",
+      "summary": "A Trump administration move to scrutinise firms moving white-collar work abroad could affect India’s global capability centres and outsourcing industry, though no immediate ban was reported.",
+      "body": [
+        "US President Donald Trump has directed attention toward American companies shifting white-collar jobs overseas, according to reporting published on December 24–25. The policy focus includes global capability centres and outsourced services, sectors in which India has built a major workforce and investment base.",
+        "The announcement is a review and political signal, not evidence that all offshore contracts or Indian operations have been prohibited. Any eventual effect will depend on the measures adopted, their scope and enforcement. Indian technology and services companies will be watching for clarity on tax, procurement and hiring rules."
+      ],
+      "imagePrompt": "Editorial illustration of a modern Indian global capability centre with software professionals connected by digital lines to a US corporate skyline, a policy review document in foreground, neutral economic analysis style."
+    },
+    {
+      "id": "gold-price-nbfc-loans",
+      "title": "Gold price retreat puts pressure on lenders exposed to gold-backed loans",
+      "eventDate": "2026-12-25",
+      "summary": "A Business Standard report citing Moody’s said a steep fall from gold’s January peak could raise loan-to-value ratios and risks for gold-focused non-bank lenders.",
+      "body": [
+        "A December 25 analysis said gold prices had fallen about 25% from their January high, potentially increasing loan-to-value ratios on existing gold-backed loans and adding asset risk for non-bank financial companies with concentrated exposure. The issue is particularly relevant to lenders whose portfolios depend heavily on gold collateral.",
+        "A falling collateral price does not automatically mean widespread defaults, but it can reduce the cushion lenders have against missed repayments and complicate refinancing. Investors and borrowers will need to watch price movements, lender disclosures and any changes in underwriting or collection practices."
+      ],
+      "imagePrompt": "Editorial finance illustration with gold bars and jewellery beside a lending ledger, a downward price chart and a cautious Indian non-bank finance office scene, no brand names or readable numbers."
+    },
+    {
+      "id": "imd-christmas-winter-alerts",
+      "title": "IMD warns of heavy Himalayan snow, dense fog and cold conditions across northern India",
+      "eventDate": "2026-12-25",
+      "summary": "The weather department forecast snow and rain in parts of the western Himalayas, fog across several northern and eastern states, and cold-day conditions over the holiday period.",
+      "body": [
+        "The India Meteorological Department’s forecast for December 25–28 points to rain and snowfall across Jammu and Kashmir, Ladakh and Himachal Pradesh, with isolated heavy or very heavy spells and possible thunderstorms or hail in some areas. Dense to very dense fog is forecast across parts of the northern plains and eastern India, affecting visibility and travel.",
+        "The outlook also signals a later fall in minimum temperatures in northwest India and Madhya Pradesh. Forecasts can change by district and update cycle, so residents, road and rail travellers, and aviation operators should follow the latest IMD bulletins and local advisories rather than treat a broad regional forecast as a precise local prediction."
+      ],
+      "imagePrompt": "Editorial weather illustration of snow-covered Himalayan ridges, a foggy northern Indian highway with cautious traffic and an IMD-style weather map motif without logos, winter safety focus."
+    },
+    {
+      "id": "mp-temperature-and-winter-break",
+      "title": "Madhya Pradesh braces for a late-December temperature dip as winter break approaches",
+      "eventDate": "2026-12-25",
+      "summary": "The IMD outlook indicates a gradual 3–5°C fall in Madhya Pradesh minimum temperatures after December 28; state school winter holidays are reported for December 31 to January 4.",
+      "body": [
+        "The national weather outlook points to a gradual decline of roughly 3–5°C in minimum temperatures over Madhya Pradesh after December 28, following a period of relatively little change. The forecast is a state-level trend and does not establish a cold-wave alert for every district.",
+        "Separate school-holiday coverage published earlier this month lists a five-day winter break from December 31 through January 4 in Madhya Pradesh. Families and schools should confirm district-level weather and holiday notices through official channels, particularly if conditions prompt local timing changes."
+      ],
+      "imagePrompt": "Editorial illustration of Bhopal or Indore in a cool winter morning with mist, students in warm clothes and a calendar marking a short school winter break, realistic regional setting."
+    },
+    {
+      "id": "pope-christmas-urbi-et-orbi",
+      "title": "Pope Leo’s Christmas message urges compassion for civilians in Gaza, Sudan and Ukraine",
+      "eventDate": "2026-12-25",
+      "summary": "In his Christmas Day blessing, Pope Leo XIV called attention to children and civilians affected by conflict and urged a renewed commitment to human dignity and peace.",
+      "body": [
+        "Pope Leo XIV used his Christmas Day Urbi et Orbi message at St Peter’s Square to highlight suffering in Gaza, Sudan and Ukraine, including civilian deaths, shortages of humanitarian aid and children enduring war and displacement. The message asked the world to confront conflict and injustice rather than become indifferent to suffering.",
+        "The address also raised concerns about a society driven by profit and efficiency, including the challenges posed by artificial intelligence, and called for progress that protects human dignity. A papal appeal does not itself change conditions on the ground, but it places humanitarian needs and peace efforts at the centre of the holiday’s global public message."
+      ],
+      "imagePrompt": "Respectful editorial illustration of Pope Leo XIV delivering a Christmas blessing from St Peter’s Square, distant symbolic scenes of humanitarian relief in Gaza, Sudan and Ukraine, solemn non-photorealistic art."
+    },
+    {
+      "id": "ukraine-christmas-truce-fraying",
+      "title": "Ukraine and Russia trade accusations as Christmas ceasefire falters",
+      "eventDate": "2026-12-25",
+      "summary": "A US-brokered two-day holiday truce was accompanied by reports of attacks and mutual accusations; independently verified details remain limited.",
+      "body": [
+        "Russian and Ukrainian officials traded claims of ceasefire violations on December 25, as attacks along the front line reportedly killed civilians and wounded others. The two-day pause, requested by US President Donald Trump, was intended to run from late Wednesday to Friday night; further short pauses had been discussed for New Year and Orthodox Christmas.",
+        "Ukraine accused Russian forces of continued drone, artillery and small-arms attacks, while Russia claimed thousands of Ukrainian violations—a figure not independently verified by the Associated Press. Kyiv proposed extending the truce through the holiday period, but Moscow said it had received no concrete proposal. The situation remains developing and claims from either side require independent confirmation."
+      ],
+      "imagePrompt": "Editorial illustration of a snow-covered Ukrainian frontline village at Christmas, damaged homes and civilians sheltering while distant soldiers observe a fragile truce, restrained humanitarian news style."
+    },
+    {
+      "id": "cape-town-settlement-fire",
+      "title": "Cape Town settlement fire destroys hundreds of homes and leaves more than 600 affected",
+      "eventDate": "2026-12-24",
+      "summary": "A fire swept through the Joe Slovo settlement in Langa overnight; city officials reported more than 600 people affected and no injuries or fatalities at the time of reporting.",
+      "body": [
+        "A blaze began around 7 p.m. on Wednesday and spread through several sections of the Joe Slovo informal settlement in Cape Town’s Langa township before being extinguished shortly after 2 a.m. on Christmas Eve. Hundreds of homes were destroyed, and residents returned to find belongings and shelters lost.",
+        "City disaster-management and fire-service officials said no injuries or deaths had been reported, while a formal damage assessment and cause investigation were pending. The disaster highlights the heightened risk in densely packed informal settlements, where limited access to services and closely built structures can allow fires to spread rapidly. Immediate needs include temporary shelter, basic supplies and rebuilding support."
+      ],
+      "imagePrompt": "Editorial illustration of Cape Town's Langa informal settlement after a nighttime fire, residents surveying charred corrugated homes and emergency crews, empathetic documentary style without graphic imagery."
+    },
+    {
+      "id": "congo-floods-christmas",
+      "title": "Flooding in the Democratic Republic of Congo kills more than 100, health ministry report says",
+      "eventDate": "2026-12-25",
+      "summary": "A Reuters report citing the health ministry said floods in Congo had killed more than a hundred people, underscoring continuing disaster and relief challenges.",
+      "body": [
+        "A December 25 Reuters video report, citing a health ministry account, said floods in the Democratic Republic of Congo had killed more than a hundred people. The report places the disaster among the urgent humanitarian developments on Christmas Day, but details on affected locations, missing people and the final toll were not fully available in the initial coverage.",
+        "Flood impacts can include destroyed homes, disrupted roads and heightened risks from contaminated water and disease. The toll and response picture may change as authorities reach isolated communities and assess damage; figures should be treated as provisional until updated by official disaster and health agencies."
+      ],
+      "imagePrompt": "Editorial illustration of floodwater inundating a Congolese riverside community, rescue workers moving supplies by boat and families on raised ground, humanitarian disaster reporting style."
+    },
+    {
+      "id": "tripoli-airport-reopens",
+      "title": "Tripoli International Airport reopens to commercial flights after more than 12 years",
+      "eventDate": "2026-12-24",
+      "summary": "Libya’s Tripoli-based Government of National Unity reopened Terminal 1 after years of closure caused by conflict and announced plans for a second terminal.",
+      "body": [
+        "Libya’s Tripoli-based authorities reopened Tripoli International Airport to commercial flights on December 24, more than 12 years after it was severely damaged during fighting in 2014. Prime Minister Abdulhamid Dbeibah said Terminal 1 was ready to receive passengers and announced construction plans for Terminal 2.",
+        "The proposed expansion, described as a Libyan-Qatari-Turkish investment partnership, is intended to raise annual capacity to 20 million passengers. Reopening could ease pressure on Mitiga Airport and improve connections, but wider recovery depends on security, airline confidence, operational safety and the country’s unresolved political divisions."
+      ],
+      "imagePrompt": "Editorial illustration of Tripoli International Airport terminal reopening with passengers and aircraft on the apron, Libyan flag accents and a second terminal under construction in the distance, hopeful but factual."
+    },
+    {
+      "id": "us-china-trade-truce-extension",
+      "title": "US and China extend trade truce for six months despite continuing chip tensions",
+      "eventDate": "2026-12-23",
+      "summary": "The two countries agreed to extend the Busan trade arrangement until July 10, according to Reuters, keeping tariff limits in place while technology disputes continue.",
+      "body": [
+        "The United States and China agreed on December 23 to extend their Busan trade truce for six months, through July 10, Reuters reported. The extension is longer than the previous two-month pause and is intended to keep tariff escalation contained while negotiations continue.",
+        "The arrangement does not resolve broader disputes over advanced semiconductors, export controls or industrial policy. Its value lies in reducing near-term uncertainty for manufacturers and global supply chains; the next test will be whether both sides maintain the commitments while political and technology tensions persist."
+      ],
+      "imagePrompt": "Editorial illustration of US and Chinese negotiators across a trade table, container ships and semiconductor wafers in the background, a calendar showing a six-month extension, balanced economic news graphic."
+    },
+    {
+      "id": "jharkhand-h5n1-crows",
+      "title": "H5N1 detected in dead crows in Jharkhand; authorities issue bird-flu alert",
+      "eventDate": "2026-12-24",
+      "summary": "Tests on dead crows found H5N1 in Dhanbad, prompting a local alert and precautionary measures; poultry infection or human cases were not established by the report.",
+      "body": [
+        "Authorities in Jharkhand issued a bird-flu alert after laboratory testing of dead crows in Dhanbad detected H5N1, according to reporting on December 24. The finding triggers surveillance and precautions to reduce contact between people, domestic birds and potentially infected wild birds.",
+        "Detection in wild birds is not the same as confirming an outbreak in poultry or human infection. Residents should avoid handling dead birds and report sightings to local veterinary or animal-health officials; any culling, containment or public-health measures should follow official instructions and confirmed test results."
+      ],
+      "imagePrompt": "Editorial illustration of wildlife health officers examining a dead crow near a Dhanbad park with warning tape and veterinary sampling equipment, clean public-health explainer style, no sensationalism."
+    },
+    {
+      "id": "christmas-global-humanitarian-focus",
+      "title": "Christmas celebrations unfold amid urgent humanitarian needs and displacement worldwide",
+      "eventDate": "2026-12-25",
+      "summary": "Christmas observances and appeals for peace coincide with ongoing displacement and humanitarian crises, with aid access and civilian protection remaining central concerns.",
+      "body": [
+        "Across many communities, Christmas celebrations and religious services took place against a backdrop of conflict, displacement and disaster. The Pope’s message highlighted Gaza, Sudan and Ukraine, while reports from Congo and South Africa described fresh emergencies affecting families during the holiday.",
+        "The common issue is the gap between public calls for compassion and the practical needs of people facing violence or losing homes: safe shelter, food, medicine, protection and reliable humanitarian access. Conditions vary by location, and this broad picture should not obscure the distinct causes or responses in each crisis."
+      ],
+      "imagePrompt": "Editorial illustration of Christmas candles and a simple community aid table with blankets, food parcels and silhouettes of displaced families, respectful global humanitarian theme."
+    },
+    {
+      "id": "india-design-education-languages",
+      "title": "Anant National University announces design education access in ten languages",
+      "eventDate": "2026-12-25",
+      "summary": "A university announcement said it is opening design-education resources or access pathways in ten languages, highlighting efforts to broaden learning beyond English.",
+      "body": [
+        "Anant National University announced on December 25 that it was opening doors to design education in ten languages. The initiative points to a wider question in Indian higher education: whether professional and creative learning can become more accessible to students who are more comfortable studying in regional languages.",
+        "The announcement is institution-led, and the reach and impact will depend on what courses, teaching materials, assessment and support are actually available in each language. It is a potentially useful inclusion step, but outcomes should be judged by student access, learning quality and sustained implementation rather than the announcement alone."
+      ],
+      "imagePrompt": "Editorial illustration of a diverse group of Indian design students learning in a studio, with books and design sketches and subtle multilingual speech bubbles represented as abstract symbols, inclusive education theme."
+    }
+  ],
+  "keyPoints": [
+    {
+      "label": "India | Banking and digital safety",
+      "text": "Several banks have reported cyber incidents, and Bank of India paused some digital transfers. Customer protection, transparent incident reporting and safe service restoration are immediate priorities."
+    },
+    {
+      "label": "India | Policy, jobs and sport",
+      "text": "The proposed public-bank governance Bill moves to committee scrutiny; US offshoring policy signals could affect India’s GCC industry, while India’s T20I win gives its cricket team a series lead."
+    },
+    {
+      "label": "Weather and public health",
+      "text": "Himalayan snow, northern fog and colder conditions warrant travel and health precautions. H5N1 in wild crows in Jharkhand calls for veterinary surveillance, not unsupported claims of a human outbreak."
+    },
+    {
+      "label": "World | Truces and humanitarian strain",
+      "text": "A fragile Ukraine holiday truce, flooding in Congo, a Cape Town settlement fire and continuing crises in Gaza and Sudan show that civilian safety and relief access remain urgent."
+    }
+  ],
+  "bottomLine": "Christmas Day’s headlines combine India’s efforts to strengthen financial safeguards and debate banking reform with sport and a changing global jobs outlook. Across the world, fragile ceasefires, severe weather and disasters continue to test the protection of civilians; official follow-up, independent verification and practical relief matter more than holiday rhetoric."
+}
