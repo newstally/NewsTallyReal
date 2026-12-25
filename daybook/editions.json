@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -10,6 +11,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-25",
+      "articleId": "daybook-20261225",
+      "title": "Christmas Day: 14 Stories Shaping India and the World",
+      "summary": "India’s banking cyber alerts and governance reform, a cricket series win, US scrutiny of offshore jobs, winter weather and humanitarian emergencies shape Christmas Day’s news."
+    },
     {
       "date": "2026-12-24",
       "articleId": "daybook-20261224",
