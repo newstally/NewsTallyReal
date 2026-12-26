@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -11,6 +12,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-26",
+      "articleId": "daybook-20261226",
+      "title": "The Day in Focus: 15 Stories That Matter",
+      "summary": "India’s state-governance talks, winter-weather emergencies and civic labour tensions meet major developments in transport, banking and technology, while conflict and political uncertainty deepen across several regions."
+    },
     {
       "date": "2026-12-25",
       "articleId": "daybook-20261225",
