@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -12,6 +13,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-27",
+      "articleId": "daybook-20261227",
+      "title": "The Day in Focus: 13 Stories Shaping India and the World",
+      "summary": "A major Madhya Pradesh policy announcement, a convoy crash, India’s farm and export outlook, a landmark women’s cricket record and urgent developments in Bangladesh, the Middle East and Africa define Sunday’s news."
+    },
     {
       "date": "2026-12-26",
       "articleId": "daybook-20261226",
