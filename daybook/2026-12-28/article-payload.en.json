@@ -1,0 +1,182 @@
+{
+  "editionDate": "2026-12-28",
+  "title": "The Day in Focus: 14 Stories Shaping India and the World",
+  "summary": "India’s industrial growth and banking data, Parliament’s tax and railway reforms, a tense Sheikh Hasina border episode, Madhya Pradesh civic and weather concerns, and sharp global security developments lead Monday’s news.",
+  "dek": "NewsTally Desk’s December 28 briefing tracks official economic data, national policy, regional developments and major world events—distinguishing confirmed facts from claims still under scrutiny.",
+  "publishedAt": "2026-12-28T19:17:01+05:30",
+  "stories": [
+    {
+      "id": "india-iip-november-growth",
+      "title": "India’s Industrial Output Growth Slows to 2.8% in November",
+      "eventDate": "2026-12-28",
+      "summary": "The official quick estimate put year-on-year industrial production growth at 2.8%, down from October’s 13.2%, with festive-calendar effects cited as one factor.",
+      "body": [
+        "India’s Index of Industrial Production (IIP) grew 2.8% year on year in November 2026, according to the quick estimate released by the Ministry of Statistics and Programme Implementation on December 28. The October estimate had been 13.2%, making the latest reading a sharp moderation. The ministry said the shift in the festive calendar and fewer effective working days partly explain the change.",
+        "Manufacturing expanded 2.8%, electricity and gas supply 9.8%, and water supply, sewerage and waste management 5.1%; mining and quarrying contracted 4.7%. The estimates are provisional and subject to revision. The next releases and sector-level data will help determine whether November was mainly a calendar effect or a broader loss of industrial momentum."
+      ],
+      "imagePrompt": "Editorial illustration of Indian factory production lines, electrical equipment assembly, mining and power grid icons around a simple downward-moderating industrial growth chart; economic newspaper art, no legible text."
+    },
+    {
+      "id": "rbi-banking-trend-report-2026",
+      "title": "RBI Reports Strong Bank Capital and Multi-Decade-Low Bad Loans",
+      "eventDate": "2026-12-28",
+      "summary": "The central bank’s annual banking report says scheduled commercial banks’ gross bad-loan ratio fell to 1.5% by September 2026, with capital buffers remaining robust.",
+      "body": [
+        "The Reserve Bank of India released its Report on Trend and Progress of Banking in India 2025–26 on December 28. It said scheduled commercial banks maintained strong capital buffers and resilient balance sheets, with a capital-to-risk-weighted-assets ratio of 17.6% at the end of September 2026. The gross non-performing asset ratio stood at 1.5%, following 1.7% at the end of March.",
+        "The report also described deposit and credit growth as accelerating and profitability as robust, while reviewing co-operative banks and non-bank financial institutions. These sector-wide figures offer a useful snapshot of financial stability, but do not remove the need to monitor individual institutions, lending risks and the quality of future credit expansion."
+      ],
+      "imagePrompt": "Editorial illustration of India's central bank building overlooking a sturdy bank vault, rising credit and deposit columns, and a falling non-performing-loan gauge; clean financial news graphic, no text."
+    },
+    {
+      "id": "gst-amendment-bills-parliament",
+      "title": "Rajya Sabha Takes Up GST Bills Aimed at Easing Compliance and Decriminalising Offences",
+      "eventDate": "2026-12-28",
+      "summary": "The House considered amendments to Central, Integrated and Union Territory GST laws after Lok Sabha passage last week, targeting prosecution thresholds and penalties.",
+      "body": [
+        "The Rajya Sabha took up three GST amendment bills on December 28 after the Lok Sabha passed them on December 24. Finance Minister Nirmala Sitharaman moved the Central GST, Integrated GST and Union Territory GST (Amendment) Bills for consideration. The proposals implement recommendations from the 57th GST Council meeting held in October.",
+        "The changes seek to remove arrest provisions for specified offences, raise the prosecution threshold and rationalise penalties and compliance requirements. The stated aim is to distinguish serious tax evasion from procedural lapses and reduce uncertainty for businesses, including smaller firms. Parliamentary consideration and the final enacted text will determine the exact scope and effective dates."
+      ],
+      "imagePrompt": "Editorial illustration of Parliament debating tax reform, a GST ledger, small-business storefronts and balanced scales representing simplified compliance; Indian policy-news illustration, no readable lettering."
+    },
+    {
+      "id": "railways-amendment-bill-2026",
+      "title": "Railways Amendment Bill Introduced in Rajya Sabha",
+      "eventDate": "2026-12-28",
+      "summary": "The Railway Minister introduced the 2026 amendment bill in the Upper House, opening a new round of parliamentary scrutiny of railway law.",
+      "body": [
+        "Railway Minister Ashwini Vaishnaw introduced the Railways (Amendment) Bill, 2026, in the Rajya Sabha on December 28, according to the day’s parliamentary agenda and legislative tracker. The bill now enters the House’s consideration process, where members can debate its provisions and the government’s rationale.",
+        "Railway legislation can affect the governance, operating framework and accountability of a system used by millions of passengers and freight customers. The bill’s detailed text and the debate will be important for assessing any changes to safety, administration or passenger-facing services; introduction alone does not mean the measure has become law."
+      ],
+      "imagePrompt": "Editorial illustration of India's Parliament alongside a modern passenger train and railway tracks, suggesting legislative review of rail governance; precise, calm policy-news style, no text."
+    },
+    {
+      "id": "veer-baal-diwas-national-awards",
+      "title": "President Presents Pradhan Mantri Rashtriya Bal Puraskar on Veer Baal Diwas",
+      "eventDate": "2026-12-28",
+      "summary": "The national child-awards ceremony recognised young achievers as India marked Veer Baal Diwas, with official events highlighting courage and service.",
+      "body": [
+        "President Droupadi Murmu presented the Pradhan Mantri Rashtriya Bal Puraskar on December 28, as India observed Veer Baal Diwas. The annual recognition honours children for exceptional achievement and contribution across fields such as bravery, innovation, sports, arts and social service. Government communications also marked the day with tributes to the Sahibzades and Mata Gujri.",
+        "The ceremony brings attention to young people whose work or courage has had an impact beyond their age group. Award citations and individual achievements are the best guide to the significance of each honour; the day also serves as a reminder to make child safety, opportunity and participation central to public policy."
+      ],
+      "imagePrompt": "Editorial illustration of a President of India award ceremony with a diverse group of young achievers receiving medals, subtle national ceremonial setting and child-focused celebration, no text."
+    },
+    {
+      "id": "hasina-border-return-attempt",
+      "title": "Sheikh Hasina Turns Back After Failed Bangladesh Return Attempt at Petrapole",
+      "eventDate": "2026-12-28",
+      "summary": "The former Bangladeshi prime minister reached the India–Bangladesh border but did not cross into Benapole; clashes and transport disruption followed amid heightened security.",
+      "body": [
+        "Former Bangladesh prime minister Sheikh Hasina attempted to return from India on December 28, reaching the Petrapole–Benapole border crossing in West Bengal before turning back. She said Bangladesh authorities had denied her entry and vowed to try again, while Bangladesh’s government has insisted that extradition procedures are the proper route. Hasina fled Bangladesh in August 2024 after a student-led uprising and faces a death sentence in absentia over the crackdown, which she disputes.",
+        "The attempt triggered heightened security and unrest near the border. Reuters reported at least seven people killed and more than 60 injured in clashes, alongside crude-bomb incidents and temporary disruptions to border crossings and rail services. Those figures are reported amid a fast-moving security situation; the event deepens a sensitive diplomatic dispute between New Delhi and Dhaka."
+      ],
+      "imagePrompt": "Editorial illustration of the fortified Petrapole–Benapole border crossing with barricades, border officers and a diplomatic tension backdrop; restrained South Asian current-affairs scene, no identifiable political figure."
+    },
+    {
+      "id": "us-strikes-cuba-havana",
+      "title": "US Strikes Cuban Military Sites in Havana, Escalating a Major Regional Crisis",
+      "eventDate": "2026-12-28",
+      "summary": "Washington said it hit military facilities and a naval shipyard; Havana condemned the operation as aggression, and lawmakers questioned its legal basis.",
+      "body": [
+        "The United States carried out strikes on military facilities and a naval shipyard in Havana on December 28, according to President Donald Trump and subsequent reporting. Trump said the operation destroyed Cuba’s offensive drones and other weapons. Cuban officials condemned the attack as illegal aggression and denied that the country posed an offensive threat to the United States.",
+        "The operation marks a sharp escalation in a prolonged pressure campaign and raises questions about regional security, civilian risk and congressional authority for military action. Initial accounts differ on damage and strategic results, and the US administration’s claims about weapons destroyed have not been independently established in full. Diplomatic responses and any further military moves remain uncertain."
+      ],
+      "imagePrompt": "Serious editorial illustration of Havana's waterfront industrial and naval facilities after a distant strike, smoke plume, emergency responders and Caribbean map context; non-graphic conflict news art."
+    },
+    {
+      "id": "ukraine-russian-strikes-blackouts",
+      "title": "Russian Strikes Kill Four in Ukraine and Cut Power in Kyiv",
+      "eventDate": "2026-12-28",
+      "summary": "Officials reported four deaths in attacks across Ukraine and new electricity outages in the capital, days before another proposed holiday pause.",
+      "body": [
+        "Russian attacks killed four people in Ukraine and caused power outages in Kyiv and surrounding areas on December 28, Ukrainian officials said. Three people died after a strike hit a home in Zaporizhzhia, while another person was killed in an attack on transport infrastructure in Zhytomyr region. The capital’s electricity supply was again disrupted as repair crews worked to restore service.",
+        "The attacks came amid diplomatic efforts to secure a broader settlement and plans for temporary holiday pauses later in the season. Both sides have accused the other of violating earlier ceasefire arrangements. Civilian casualties and damage to energy infrastructure continue to complicate any path toward a durable truce."
+      ],
+      "imagePrompt": "Editorial illustration of Kyiv apartment blocks in winter with darkened windows, utility repair crews and a distant emergency glow, with a small inset map of Ukraine's affected regions; sober non-graphic war reporting."
+    },
+    {
+      "id": "serbia-saicic-presidential-election",
+      "title": "Serbia’s Student-Backed Candidate Wins Presidency in Early Official Count",
+      "eventDate": "2026-12-28",
+      "summary": "Early election commission results gave chemistry academic Radomir Saicic a sweeping lead after a student movement’s anti-corruption campaign reshaped national politics.",
+      "body": [
+        "Serbia’s Republic Election Commission published an early official tally on December 28 confirming a decisive victory for student-backed candidate Radomir Saicic in the weekend presidential election. The near-complete count put him at 84.7% of ballots, with Socialist Party leader Ivica Dacic at 8.5%. The Serbian Progressive Party, associated with former president Aleksandar Vucic, boycotted the vote.",
+        "The result follows a student movement’s breakthrough in parliamentary politics after anti-corruption protests and a major shift in the country’s governing landscape. The new leadership will face pressure to deliver institutional reforms and maintain public confidence, while the boycott and low turnout raise questions about the breadth of the mandate. The official final result and transition timetable remain the next milestones."
+      ],
+      "imagePrompt": "Editorial illustration of a Serbian election ballot box, student demonstrators holding blank placards and a Belgrade government skyline, portraying a political transition without party logos or readable text."
+    },
+    {
+      "id": "japan-executes-two-prisoners",
+      "title": "Japan Executes Two Death-Row Inmates, Including Convict in Care-Centre Mass Killing",
+      "eventDate": "2026-12-28",
+      "summary": "Justice officials confirmed executions of two prisoners, reopening debate over capital punishment, transparency and disability rights.",
+      "body": [
+        "Japanese justice officials confirmed on December 28 that two death-row inmates had been executed, including Satoshi Uematsu, convicted of killing 19 people and injuring 26 at a residential care centre near Tokyo in 2016. The second prisoner had been convicted of killing a woman during a robbery. The executions were reported by the Associated Press.",
+        "Uematsu’s case drew particular attention because his crimes were linked to extreme prejudice against people with disabilities. The executions renew scrutiny of Japan’s capital-punishment system, which faces criticism over secrecy, prisoner notification and the limited public visibility of the process. The government has not announced a change in policy."
+      ],
+      "imagePrompt": "Editorial illustration of a Japanese justice ministry building, a closed prison gate and a symbolic balance scale, with a subtle accessibility motif to represent the public debate; respectful, non-graphic, no text."
+    },
+    {
+      "id": "sudan-ethiopia-diplomatic-break",
+      "title": "Sudan Recalls Ambassador and Closes Border Crossing Amid Ethiopia Accusations",
+      "eventDate": "2026-12-28",
+      "summary": "Khartoum accused Ethiopia of backing cross-border attacks, recalled its envoy and shut the Gallabat–Metema crossing; Addis Ababa has rejected related claims.",
+      "body": [
+        "Sudan’s foreign minister announced on December 27 that the country was recalling its ambassador to Ethiopia for consultations and closing the Al-Gallabat–Metema border crossing, citing alleged Ethiopian aggression. Sudanese officials accused forces operating from Ethiopian territory of supporting attacks in eastern Sudan, while Ethiopia has rejected allegations of backing the Rapid Support Forces and accused Sudanese actors of cross-border interference.",
+        "The dispute adds a dangerous regional dimension to Sudan’s civil war and could affect trade, movement and humanitarian access across the frontier. The claims remain contested, and independent verification of military involvement is limited. Diplomatic contacts and any reopening of the crossing will be important indicators of whether tensions are contained or widen."
+      ],
+      "imagePrompt": "Editorial illustration of the Sudan–Ethiopia frontier and Gallabat–Metema border gate closed, two flags on opposite sides, displaced civilians and diplomatic silhouettes in the background; no combat or propaganda."
+    },
+    {
+      "id": "mp-sanitation-workers-strike",
+      "title": "Madhya Pradesh Sanitation Strike Continues as Bhopal Reports Normal Civic Services",
+      "eventDate": "2026-12-28",
+      "summary": "Unions are pressing for a timetable on pay issues and withdrawal of disciplinary action, while Bhopal Municipal Corporation says collection and cleaning continue.",
+      "body": [
+        "A sanitation workers’ strike across Madhya Pradesh remained unresolved on December 28, with union leaders seeking a clear timeline for pay-related demands and the withdrawal of disciplinary action. Bhopal Municipal Corporation said routine cleaning and garbage collection had continued normally, reporting about 1,000 metric tonnes of waste collected on Sunday.",
+        "The dispute involves Class IV urban-local-body employees whose pay matters have been referred to the State Pay Anomaly Commission. Officials and unions differ on the extent of disruption and the status of the strike. The next step is likely to depend on negotiations, the commission’s process and whether disciplinary measures are reconsidered."
+      ],
+      "imagePrompt": "Editorial illustration of Bhopal municipal sanitation workers, garbage collection trucks and city street-cleaning operations alongside a peaceful labour negotiation scene; balanced local-news visual, no text."
+    },
+    {
+      "id": "mp-thunderstorm-lightning-weather-alert",
+      "title": "Madhya Pradesh Faces Thunderstorm and Lightning Alerts as Cold Weather Builds",
+      "eventDate": "2026-12-28",
+      "summary": "Weather reports warned of showers and lightning in several districts, with fog and a colder spell expected to affect travel later in the week.",
+      "body": [
+        "Madhya Pradesh faced a changeable winter-weather pattern on December 28, with forecasts of cloudy skies, light rain and thunderstorms under the influence of an active western disturbance. Local reporting citing weather alerts said lightning warnings covered multiple districts, while temperatures were expected to fall as the system moved through.",
+        "Fog has already affected rail movement in parts of the state, and forecasts indicate denser fog in northern districts toward the end of the month. Residents should follow district-level IMD advisories, avoid exposed areas during lightning and allow extra travel time. Forecasts can change, so warning areas and timing should be checked against the latest official bulletin."
+      ],
+      "imagePrompt": "Editorial illustration of Madhya Pradesh winter landscape with storm clouds, lightning over fields, foggy railway tracks and a weather warning map motif; practical public-safety weather graphic, no text."
+    },
+    {
+      "id": "delhi-rain-air-quality",
+      "title": "Delhi Sees Winter Rain but Air Quality Remains Very Poor",
+      "eventDate": "2026-12-28",
+      "summary": "Light rain and an IMD yellow alert brought a brief weather shift, while the city’s AQI remained at 326 in the very-poor category.",
+      "body": [
+        "Parts of Delhi received light rain on December 28, with the India Meteorological Department forecasting further showers and possible thunderstorms under a yellow alert. Safdarjung recorded 1.7 millimetres of rainfall, while other city stations reported smaller amounts. The minimum temperature at Safdarjung was 14.1°C, above the seasonal norm.",
+        "Despite the rain, the Central Pollution Control Board’s reported air-quality index was 326 at 9:05 a.m., placing the capital in the ‘very poor’ band. Rain may temporarily influence pollution levels, but it is not a substitute for sustained emissions control. Residents with respiratory conditions should monitor official health and air-quality guidance as weather conditions evolve."
+      ],
+      "imagePrompt": "Editorial illustration of Delhi's winter skyline under light rain and haze, India Gate silhouette, wet roads, air-quality monitor showing a red very-poor band without legible numbers; atmospheric environment news art."
+    }
+  ],
+  "keyPoints": [
+    {
+      "label": "India: economy and institutions",
+      "text": "Industrial growth eased to 2.8% in November, while the RBI reported stronger bank capital and low bad-loan ratios. GST amendments and a Railways bill are moving through Parliament, with final provisions and implementation still to come."
+    },
+    {
+      "label": "Governance and public life",
+      "text": "Veer Baal Diwas recognised young achievers, while Sheikh Hasina’s failed border return attempt triggered unrest and diplomatic tension. Madhya Pradesh’s sanitation dispute remains unresolved even as civic services reportedly continue."
+    },
+    {
+      "label": "Weather and public safety",
+      "text": "Thunderstorm, lightning and fog risks in Madhya Pradesh and rain alongside very poor air quality in Delhi require residents to rely on current official advisories and plan travel carefully."
+    },
+    {
+      "label": "Global security and political change",
+      "text": "The US strikes in Cuba mark a major escalation; Ukraine faces renewed power disruption, Serbia enters a political transition, Japan’s executions renew capital-punishment debate, and Sudan–Ethiopia tensions risk widening conflict."
+    }
+  ],
+  "bottomLine": "December 28 is a day of mixed economic signals and consequential institutional moves in India, set against a volatile global security picture. The immediate test is whether political announcements translate into transparent rules and accountable action, while governments protect civilians and prevent local disputes from becoming wider crises."
+}
