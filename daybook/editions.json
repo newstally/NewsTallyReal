@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-28",
     "2026-12-27",
     "2026-12-26",
     "2026-12-25",
@@ -13,6 +14,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-28",
+      "articleId": "daybook-20261228",
+      "title": "The Day in Focus: 14 Stories Shaping India and the World",
+      "summary": "India’s industrial growth and banking data, Parliament’s tax and railway reforms, a tense Sheikh Hasina border episode, Madhya Pradesh civic and weather concerns, and sharp global security developments lead Monday’s news."
+    },
     {
       "date": "2026-12-27",
       "articleId": "daybook-20261227",
