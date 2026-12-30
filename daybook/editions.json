@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-30",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -14,6 +15,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-30",
+      "articleId": "daybook-20261230",
+      "title": "The Day in Focus: 15 Stories Closing India’s Year in Parliament and Global Affairs",
+      "summary": "Parliament’s winter-session close and new rail, sport and product-origin legislation meet India’s food and digital milestones, a severe Tamil Nadu drought, winter hazards, the Sheikh Hasina border dispute and a widening international backlash over US strikes on Cuba."
+    },
     {
       "date": "2026-12-28",
       "articleId": "daybook-20261228",
