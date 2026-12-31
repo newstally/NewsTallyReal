@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-28",
     "2026-12-27",
@@ -15,6 +16,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2026-12-31",
+      "articleId": "daybook-20261231",
+      "title": "The Day in Focus: 12 Stories Closing 2026 with India’s Policy, Weather and Global Security in Focus",
+      "summary": "India’s new delimitation panel, Himalayan rescue and fog alerts, RBI’s financial-risk warning and market pressures, plus fragile global ceasefires, US-Cuba tensions and major year-end transitions shape December 31."
+    },
     {
       "date": "2026-12-30",
       "articleId": "daybook-20261230",
