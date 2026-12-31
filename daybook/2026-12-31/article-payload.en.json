@@ -1,6 +1,6 @@
 {
   "editionDate": "2026-12-31",
-  "title": "The Day in Focus: 12 Stories Closing 2026 with India’s Policy, Weather and Global Security in Focus",
+  "title": "The Day in Focus: 14 Stories Closing 2026 with India’s Policy, Weather and Global Security in Focus",
   "summary": "India’s new delimitation panel, Himalayan rescue and fog alerts, RBI’s financial-risk warning and market pressures, plus fragile global ceasefires, US-Cuba tensions and major year-end transitions shape December 31.",
   "dek": "A verified year-end briefing on public policy, finance, safety, diplomacy and global developments—distinguishing confirmed facts from developing reports.",
   "publishedAt": "2026-12-31T19:05:26+05:30",
@@ -147,6 +147,17 @@
         "The announcements frame trade and investment as a route to growth, but the impact will depend on agreement details, implementation timelines, export competitiveness and domestic job creation. Government summaries are a policy assessment; outcomes should be judged against trade, investment and employment data as those become available."
       ],
       "imagePrompt": "Editorial illustration of Indian port containers, trade route lines connecting India to Europe, Britain, New Zealand and Oman, manufacturing workers and a growth chart, year-end economy theme."
+    },
+    {
+      "id": "gurez-village-avalanche",
+      "title": "Massive Avalanche Buries Gurez Village; Rescue Operation Underway as Toll Remains Unclear",
+      "eventDate": "2026-12-31",
+      "summary": "A large avalanche struck Gurez in Bandipora district, burying homes and prompting urgent rescue operations; early casualty estimates are conflicting and evolving.",
+      "body": [
+        "A major avalanche struck G.G. Sheikh village in the Gurez area of Jammu and Kashmir's Bandipora district on December 31, according to Akashvani. Officials said several houses were buried and a rescue operation was launched. News reports later carried sharply differing preliminary casualty estimates, so a definitive toll was not yet established at the time of this edition.",
+        "The incident is unfolding amid severe snowfall and multiple weather-related emergencies across the western Himalaya. Rescue teams, medical support and access to the affected village are the immediate priorities; readers should treat early figures as provisional until district authorities issue a consolidated update."
+      ],
+      "imagePrompt": "Editorial illustration of a remote Gurez village in a snow-covered Himalayan valley with avalanche debris near damaged rooftops and rescue workers searching carefully, respectful non-graphic disaster coverage, no visible casualties."
     }
   ],
   "keyPoints": [
