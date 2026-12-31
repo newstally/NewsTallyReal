@@ -1,0 +1,171 @@
+{
+  "editionDate": "2026-12-31",
+  "title": "The Day in Focus: 12 Stories Closing 2026 with India’s Policy, Weather and Global Security in Focus",
+  "summary": "India’s new delimitation panel, Himalayan rescue and fog alerts, RBI’s financial-risk warning and market pressures, plus fragile global ceasefires, US-Cuba tensions and major year-end transitions shape December 31.",
+  "dek": "A verified year-end briefing on public policy, finance, safety, diplomacy and global developments—distinguishing confirmed facts from developing reports.",
+  "publishedAt": "2026-12-31T19:05:26+05:30",
+  "stories": [
+    {
+      "id": "delimitation-commission-formed",
+      "title": "Centre Constitutes Delimitation Commission, Opening a High-Stakes Electoral Redrawing",
+      "eventDate": "2026-12-31",
+      "summary": "A new commission chaired by retired Supreme Court judge Satish Chandra Sharma has been constituted to redraw parliamentary and assembly constituencies.",
+      "body": [
+        "The Union government has notified a Delimitation Commission chaired by retired Supreme Court judge Satish Chandra Sharma. Chief Election Commissioner Gyanesh Kumar is an ex-officio member, alongside the State Election Commissioners of affected states. The commission has a two-year tenure, according to the notification reported by Akashvani.",
+        "The exercise is being linked by the government to implementing one-third reservation for women in legislatures. Delimitation can reshape representation between regions and communities, so its legal framework, population basis, consultation process and transparency will be closely watched. The commission's detailed schedule and state-level process are the next milestones."
+      ],
+      "imagePrompt": "Editorial illustration of India's Election Commission and Parliament with a transparent map grid being redrawn across state constituencies, diverse voters observing a public consultation, neutral documentary illustration, no text."
+    },
+    {
+      "id": "ladakh-avalanche-rescue",
+      "title": "Army and Air Force Continue Rescue After Deadly Snow and Avalanche Disruptions in Kashmir and Ladakh",
+      "eventDate": "2026-12-31",
+      "summary": "Military and civil agencies are evacuating stranded people and delivering supplies after severe snowfall and avalanche incidents in the Himalayan region.",
+      "body": [
+        "Rescue and relief operations are continuing in avalanche-affected areas around Minamarg near Dras and parts of Jammu and Kashmir. The Indian Air Force reported evacuating 195 civilians and airlifting 580 kilograms of essential ration; the Indian Express reported fatalities across weather-related incidents, with details varying by affected location.",
+        "The situation remains hazardous and casualty figures may change as teams reach remote areas. Authorities are prioritising evacuation, medical support and road access; residents and travellers should follow official advisories rather than attempt journeys through unstable snow or blocked routes."
+      ],
+      "imagePrompt": "Rescue helicopter hovering over a snowbound Himalayan valley near Dras, army rescue teams helping civilians near avalanche debris, cold-weather documentary editorial illustration, no dramatic invented injuries."
+    },
+    {
+      "id": "dense-fog-north-india-imd",
+      "title": "IMD Issues Orange Warning for Very Dense Fog Across North India",
+      "eventDate": "2026-12-31",
+      "summary": "Very dense fog is forecast across Delhi, Punjab, Haryana and Chandigarh, with wider winter weather alerts in several states.",
+      "body": [
+        "The India Meteorological Department issued an orange warning for very dense fog in Delhi, Haryana, Punjab and Chandigarh for December 31. Fog and cold conditions are also expected in parts of Uttar Pradesh, Bihar, Rajasthan, Odisha and the Himalayan foothills, according to the national broadcaster's weather bulletin.",
+        "Low visibility can disrupt road, rail and aviation operations and increase collision risk. Travellers should check current transport updates, use low-beam lights and maintain safe distances; forecast details can shift as local conditions evolve."
+      ],
+      "imagePrompt": "Winter dawn on a North Indian highway disappearing into thick fog, cars using dim low beams and a road safety sign, restrained atmospheric editorial illustration."
+    },
+    {
+      "id": "sikkim-namchi-earthquakes",
+      "title": "Two Low-Intensity Earthquakes Jolt Sikkim’s Namchi District",
+      "eventDate": "2026-12-31",
+      "summary": "The National Centre for Seismology recorded two small earthquakes near Namchi; officials reported no immediate damage or casualties.",
+      "body": [
+        "Two earthquakes of magnitude 2.9 and 3.0 were recorded near Namchi district in Sikkim during the early hours of December 31, with epicentres near Ravangla, according to the National Centre for Seismology as cited by Indian Express. Residents reported being woken by the tremors.",
+        "Authorities said there were no immediate reports of casualties or property damage. Small earthquakes are not reliable predictors of larger events, but residents should keep emergency exits clear and report structural damage or unusual after-effects to local authorities."
+      ],
+      "imagePrompt": "Illustrated seismic monitoring station in Sikkim with a small tremor trace and Himalayan foothill town at dawn, factual calm editorial science art, no quake-damaged buildings."
+    },
+    {
+      "id": "russia-ukraine-new-year-truce",
+      "title": "Russia and Ukraine Begin a Two-Day New Year Ceasefire Amid Continued Distrust",
+      "eventDate": "2026-12-31",
+      "summary": "A short New Year truce has begun, alongside prisoner-exchange efforts, after repeated accusations of ceasefire violations and fresh attacks.",
+      "body": [
+        "Russia and Ukraine entered a 48-hour New Year ceasefire on December 31, following recent holiday pauses and prisoner exchanges. Akashvani and News9 report the truce is due to expire on the evening of January 1; both sides have previously accused each other of violating temporary ceasefires.",
+        "The pause offers a limited opportunity for humanitarian access and further exchanges, but it is not a broader peace agreement. Reports of strikes and damage shortly before the truce underline the fragility; independent confirmation of specific incidents remains important as information emerges."
+      ],
+      "imagePrompt": "Editorial illustration of a winter frontline landscape with two distant opposing positions, a temporary white ceasefire banner and humanitarian prisoner-exchange vehicles, subdued non-graphic style."
+    },
+    {
+      "id": "us-cuba-strikes-airspace",
+      "title": "US Strikes in Cuba Trigger Flight Restrictions and Diplomatic Alarm",
+      "eventDate": "2026-12-31",
+      "summary": "US officials have acknowledged strikes on a Cuban naval shipyard, while aviation authorities extended safety restrictions over parts of eastern Cuba.",
+      "body": [
+        "Akashvani reported that US President Donald Trump informed Congress that American forces had carried out airstrikes on a naval shipyard in Havana, describing the action as limited and tied to national security. The Federal Aviation Administration extended flight restrictions over parts of eastern Cuba through New Year's Day, citing risks to aviation safety amid military activity.",
+        "The episode raises serious questions about escalation, civilian protection and regional stability. Details about damage, casualties and the Cuban government's response remain developing and should not be treated as independently confirmed until additional official and reputable reporting is available."
+      ],
+      "imagePrompt": "Editorial illustration of Havana's coastal naval-industrial skyline under a tense night sky with distant aircraft silhouettes and civil aviation route map overlay, non-graphic, no explosions or text."
+    },
+    {
+      "id": "un-secretary-general-transition",
+      "title": "António Guterres Concludes Ten-Year UN Tenure as Caretaker Transition Begins",
+      "eventDate": "2026-12-31",
+      "summary": "UN Secretary-General António Guterres has departed headquarters at the end of his decade-long term, with Catherine Pollard serving as caretaker successor.",
+      "body": [
+        "António Guterres concluded his ten-year tenure as United Nations Secretary-General on December 31, bidding farewell to staff and diplomats at UN headquarters. News9 reported that Catherine Pollard is taking over in a caretaker capacity, becoming the first woman to lead the organisation in this interim role in decades.",
+        "The transition comes as the UN faces conflict, humanitarian crises, climate pressures and debates over institutional effectiveness. A caretaker handover keeps operations moving while member states determine the next permanent leadership and priorities."
+      ],
+      "imagePrompt": "Editorial illustration of the United Nations headquarters flag-lined plaza at a leadership handover, departing diplomat and incoming woman caretaker shown as respectful silhouettes, global diplomacy theme."
+    },
+    {
+      "id": "rbi-financial-stability-report",
+      "title": "RBI Says Banks Remain Strong but Flags Cyber, AI and Household-Credit Risks",
+      "eventDate": "2026-12-30",
+      "summary": "The central bank's December Financial Stability Report finds improving bank asset quality while warning of cyber threats, AI-linked financial risks and pockets of borrower stress.",
+      "body": [
+        "The Reserve Bank of India released its December 2026 Financial Stability Report on December 30. It says the financial system remains resilient, supported by capital and liquidity buffers, sound corporate balance sheets and improved asset quality. Banks' gross non-performing asset ratio fell to 1.6% in September 2026, according to reporting on the report.",
+        "The RBI nevertheless flags rising cyberattacks, dependence on shared technology providers, AI-related financing vulnerabilities and stress in unsecured consumer and gold lending. The findings point to a need for stronger risk controls and borrower monitoring, not a claim that the banking system is in immediate crisis."
+      ],
+      "imagePrompt": "Editorial illustration of a robust Indian bank vault balanced against a digital shield, AI circuitry, cyber threat icons and a household loan ledger, clean financial-news graphic."
+    },
+    {
+      "id": "india-bonds-year-end-pressure",
+      "title": "Indian Government Bonds End a Volatile Year Under Oil, Inflation and Borrowing Pressure",
+      "eventDate": "2026-12-31",
+      "summary": "Reuters reports Indian bonds had their weakest annual performance since 2022 as energy costs, yields and policy tightening weighed on markets.",
+      "body": [
+        "Indian government bonds suffered their worst year since 2022, with the 10-year yield rising 71 basis points to 7.304%, Reuters reported on December 31. The report links the pressure to higher crude prices amid geopolitical conflict, inflation above the RBI's tolerance threshold, tighter policy and expectations of substantial government borrowing.",
+        "The market outlook for 2027 depends on energy prices, inflation, liquidity and foreign capital flows. Bond yields affect government financing costs and can influence borrowing rates across the economy; the annual figures are market data, not a forecast of guaranteed future returns."
+      ],
+      "imagePrompt": "Editorial illustration of Indian government bond certificates and yield curve rising against an oil barrel, rupee symbol and trading screen, restrained macroeconomics visual."
+    },
+    {
+      "id": "india-oman-army-exercise",
+      "title": "India and Oman Agree to Expand Joint Army Exercise Al Najah",
+      "eventDate": "2026-12-31",
+      "summary": "The two countries agreed to broaden their army-to-army exercise following staff talks in Muscat, incorporating lessons from recent conflicts.",
+      "body": [
+        "India and Oman agreed to expand the scope of their joint military exercise Al Najah during the fourth Army-to-Army Staff Talks in Muscat, according to the Indian Army as reported by Akashvani on December 31. The planned changes are intended to incorporate lessons from recent global conflicts.",
+        "The agreement adds a practical defence-cooperation element to India's wider Gulf partnerships. Specific exercise dates, participating units and expanded training components will depend on subsequent military planning and official announcements."
+      ],
+      "imagePrompt": "Editorial illustration of Indian and Omani soldiers conducting a joint field training exercise in a desert training area, flags subtly visible, cooperative professional tone."
+    },
+    {
+      "id": "medicine-abuse-regulatory-crackdown",
+      "title": "Centre Urges States to Intensify Checks on Medicines Vulnerable to Misuse",
+      "eventDate": "2026-12-31",
+      "summary": "The Health Ministry has asked states and union territories to strengthen inspections and surveillance against unauthorised sale and diversion of medicines with abuse potential.",
+      "body": [
+        "The Union Health Ministry called on states and union territories to intensify inspections, improve surveillance and enforce rules against unauthorised sale and illegal diversion of medicines that have potential for abuse, Akashvani reported on December 31.",
+        "The effort aims to protect patients while reducing misuse through weak distribution controls. Its effectiveness will depend on consistent pharmacy inspections, traceable supply chains, coordination among drug regulators and safeguards that keep legitimate access to prescribed treatment intact."
+      ],
+      "imagePrompt": "Editorial illustration of a pharmacist checking prescription records and medicine supply cartons under a regulatory inspection checklist, public-health compliance theme, no brand names."
+    },
+    {
+      "id": "starlink-jio-oneweb-satellite-licences",
+      "title": "Satellite Internet Licences for Starlink, Jio and OneWeb Mark a New Connectivity Step",
+      "eventDate": "2026-12-31",
+      "summary": "A news summary reports the Department of Telecommunications granted satellite authorisations to three providers, while service launch still awaits spectrum assignment.",
+      "body": [
+        "Measured Edition's December 31 briefing reports that the Department of Telecommunications granted Unified Licences with satellite authorisation to Starlink, Jio Satellite Communications and OneWeb India, as stated to the Rajya Sabha. The report notes that the companies cannot begin services until spectrum is assigned.",
+        "Satellite broadband could extend connectivity to remote and underserved areas, but licensing is only one stage of launch. Spectrum allocation, security and regulatory conditions, pricing and coverage commitments will determine when consumers can actually use services."
+      ],
+      "imagePrompt": "Editorial illustration of a satellite beaming broadband to a rural Indian village and mountain hamlet, three ground terminals and telecom network lines, optimistic but realistic technology art."
+    },
+    {
+      "id": "year-end-india-trade-pacts-review",
+      "title": "India’s Year-End Economic Review Highlights Trade Deals and Growth Targets",
+      "eventDate": "2026-12-31",
+      "summary": "The Prime Minister's year-end recap and Commerce Ministry review point to trade agreements, growth and global engagement as major 2026 policy themes.",
+      "body": [
+        "Prime Minister Narendra Modi's year-end review described 2026 as a year of delivery and highlighted trade pacts with the European Union, United Kingdom, New Zealand and Oman, alongside India's role in global forums. Akashvani's December 31 bulletin also cited second-quarter GDP growth of 7.9% as part of the government's recap.",
+        "The announcements frame trade and investment as a route to growth, but the impact will depend on agreement details, implementation timelines, export competitiveness and domestic job creation. Government summaries are a policy assessment; outcomes should be judged against trade, investment and employment data as those become available."
+      ],
+      "imagePrompt": "Editorial illustration of Indian port containers, trade route lines connecting India to Europe, Britain, New Zealand and Oman, manufacturing workers and a growth chart, year-end economy theme."
+    }
+  ],
+  "keyPoints": [
+    {
+      "label": "Governance & representation",
+      "text": "The new Delimitation Commission could reshape electoral representation and women’s reservation; process, population basis and consultation will matter."
+    },
+    {
+      "label": "Safety & winter hazards",
+      "text": "Avalanche rescue, snowfall disruption, dense fog and small Sikkim tremors underline the need for official advisories and resilient emergency response."
+    },
+    {
+      "label": "Finance & technology risk",
+      "text": "RBI sees a resilient banking system but warns cyber and AI threats, household borrowing and market volatility require stronger vigilance."
+    },
+    {
+      "label": "Global stability",
+      "text": "Short Russia–Ukraine truces and US-Cuba tensions show how humanitarian openings and security escalations coexist at year-end."
+    }
+  ],
+  "bottomLine": "India closes 2026 with major institutional and economic decisions in motion, while severe winter hazards at home and fragile security developments abroad make public accountability, credible information and preparedness the defining priorities for the year ahead."
+}
