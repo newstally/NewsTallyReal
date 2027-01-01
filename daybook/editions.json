@@ -1,5 +1,6 @@
 {
   "editionDates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-28",
@@ -16,6 +17,12 @@
     "2026-12-17"
   ],
   "editions": [
+    {
+      "date": "2027-01-01",
+      "articleId": "daybook-20270101",
+      "title": "The Day in Focus: 15 Stories Opening 2027 Across India and the World",
+      "summary": "India opens 2027 with new transport, climate and broadcasting rules, an anti-doping law update, education and recruitment announcements, and an urgent avalanche response in Kashmir. Global trade, energy, conflict and public-health changes shape the first day of the year."
+    },
     {
       "date": "2026-12-31",
       "articleId": "daybook-20261231",
